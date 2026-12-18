@@ -1171,7 +1171,7 @@ function lxiOrder(xi){
   return [by("GK"),by("RB"),...cb,by("LB"),by("DM-L"),by("DM-R"),by("CAM"),by("LW"),by("RW"),by("ST")].filter(Boolean);
 }
 function lxiPos(p){ return p.slot==="CB"?(p.side==="L"?"CD-L":"CD-R"):({GK:"G",RB:"RB",LB:"LB","DM-L":"LM","DM-R":"RM",CAM:"AM",LW:"AM-L",RW:"AM-R",ST:"F"})[p.slot]; }
-function lxiPitch(xi,id,opt){ const CL=(opt&&opt.col)||CL, CARTS=(opt&&opt.cart)||LXI_CART;
+function lxiPitch(xi,id,opt){ const CL=(opt&&opt.col)||LXC.liv, CARTS=(opt&&opt.cart)||LXI_CART;
   const k=6, lay=lxLayout(xi.map((p,i)=>({no:p.no||"",s:p.name,pos:lxiPos(p),fp:i+1,rate:p.rate})), "4-2-3-1"), pt=lxPitch(k,id);
   const node=({p,x,y})=>{ const [cx,cy]=pt.P(x,y), r=14, cart=CARTS[p.s], pts=[...Array(6)].map((_,q)=>{ const a=(-90+q*60)*Math.PI/180; return `${(cx+r*Math.cos(a)).toFixed(1)},${(cy+r*Math.sin(a)).toFixed(1)}`; }).join(" ");
     return `<g><polygon points="${pts}" fill="${CL}2e" stroke="${CL}" stroke-width="2" style="filter:drop-shadow(0 0 6px ${CL})"/>
