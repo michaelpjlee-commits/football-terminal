@@ -10,4 +10,4 @@ A football dashboard in the style of a trading terminal, by [@tamerton](https://
 
 Open it here: https://football.tamertongroup.co.uk/
 
-The page is a single static `index.html`. It reads live data from a published Google Sheet that refreshes every night, using data from the official Fantasy Premier League API, Transfermarkt market values, ESPN, LFChistory.net, TheCelticWiki and Wikipedia. Not affiliated with Football Manager, the Premier League, Liverpool FC, Celtic FC, Transfermarkt, ESPN, LFChistory.net or TheCelticWiki.
+The page is a single static `index.html`. Not affiliated with Football Manager, the Premier League, Liverpool FC or Celtic FC.
