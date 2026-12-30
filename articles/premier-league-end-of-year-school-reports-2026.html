@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premier League end-of-year school reports 2026 | Football Terminal</title>
+<meta name="description" content="End-of-year school reports for all 20 Premier League clubs, with grades for attack, defence, form and behaviour, a star pupil and a teacher's comment for each.">
+<link rel="canonical" href="https://football.tamertongroup.co.uk/articles/premier-league-end-of-year-school-reports-2026.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Football Terminal">
+<meta property="og:title" content="Premier League end-of-year school reports 2026">
+<meta property="og:description" content="Report cards for all 20 Premier League clubs, correct to 30 December 2026. Arsenal top the class, and Hull City have the most yellow cards.">
+<meta property="og:url" content="https://football.tamertongroup.co.uk/articles/premier-league-end-of-year-school-reports-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@tamerton">
+<meta name="twitter:title" content="Premier League end-of-year school reports 2026">
+<meta name="twitter:description" content="Report cards for all 20 Premier League clubs, correct to 30 December 2026. Arsenal top the class, and Hull City have the most yellow cards.">
+<style>
+:root{
+  --bg:#05070a; --panel:#0b1016; --panel2:#0e151d; --line:#1a2a33;
+  --green:#00ff9c; --gold:#ffc940; --red:#ff4d6d; --blue:#4cc9f0;
+  --txt:#d7e3ea; --dim:#8aa0ad;
+  --mono:"JetBrains Mono","Fira Code","SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:"Inter","Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+body{
+  background-image:
+    linear-gradient(rgba(0,255,156,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,255,156,.035) 1px,transparent 1px),
+    radial-gradient(ellipse at top,rgba(0,255,156,.08),transparent 60%);
+  background-size:32px 32px,32px 32px,100% 100%;
+}
+.top{padding:14px 22px;border-bottom:1px solid var(--line);background:rgba(5,7,10,.85);font-family:var(--mono);font-size:13px;letter-spacing:.08em}
+.top a{color:var(--green);text-decoration:none}
+.top a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:34px 20px 60px}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--green);margin:0 0 10px}
+h1{font-size:2.4rem;line-height:1.15;margin:0 0 14px;font-weight:800;color:#f0f8fa}
+.standfirst{font-size:1.15rem;color:#b9c9d3;margin:0 0 14px}
+.meta{font-family:var(--mono);font-size:12px;color:var(--dim);letter-spacing:.06em;margin:0 0 26px}
+.meta b{color:var(--green);font-weight:600}
+a{color:var(--blue)}
+.report{
+  background:linear-gradient(180deg,#101820,#0b1016);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:18px 18px 8px;
+  margin:18px 0 22px;
+  box-shadow:0 0 0 1px rgba(0,255,156,.04), inset 0 1px 0 rgba(255,255,255,.03);
+  position:relative;
+}
+.report:before{
+  content:"";
+  position:absolute; left:0; top:14px; bottom:14px; width:3px;
+  background:var(--green); border-radius:2px;
+}
+.rh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;border-bottom:1px dashed #2a3d48;padding:0 0 10px 8px;margin-bottom:12px}
+.rn{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:0 0 4px}
+.report h2{font-size:1.55rem;margin:0;color:#f0f8fa;border:0;padding:0}
+.rp{font-family:var(--mono);font-size:13px;color:var(--gold);margin:6px 0 0;white-space:nowrap}
+.tutor{margin:0 0 12px;padding-left:8px}
+.tutor span,.line span{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:2px}
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px;padding-left:8px}
+.grade{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 8px;text-align:center}
+.gl{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.gv{display:block;font-size:1.8rem;font-weight:800;line-height:1.15;margin-top:2px}
+.gA{color:var(--green)} .gB{color:var(--blue)} .gC{color:var(--gold)} .gD{color:#ff9f43} .gE{color:var(--red)}
+.line{margin:0 0 12px;padding-left:8px}
+.comment{background:rgba(255,77,109,.04);border-left:2px solid rgba(255,77,109,.55);padding:8px 10px 8px 12px;margin-left:8px;border-radius:0 8px 8px 0}
+.note{font-family:var(--mono);font-size:13px;color:var(--dim);margin:28px 0 0}
+footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--dim)}
+footer a{color:var(--green);text-decoration:none}
+@media (max-width:760px){
+  h1{font-size:1.8rem}
+  .rh{flex-direction:column}
+  .grades{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="top"><a href="https://football.tamertongroup.co.uk">&#9666; Football Terminal</a> &nbsp;/&nbsp; <a href="/articles/">Articles</a></div>
+<article class="wrap">
+  <p class="kicker">Premier League &middot; End of year</p>
+  <h1>Premier League end-of-year school reports 2026</h1>
+  <p class="standfirst">The end-of-term reports are in. All 20 Premier League clubs have been marked on attack, defence, form and behaviour, with a star pupil, a teacher's comment and a target for next term.</p>
+  <p class="meta">Correct to Wednesday 30 December 2026, including the games on Tuesday 29 December &middot; by <b>@tamerton</b></p>
+
+  <section class="report" id="r1">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 1 of 20</p>
+        <h2>Arsenal</h2>
+      </div>
+      <p class="rp">1st &middot; 38 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Mikel Arteta</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gA">A</span></div><div class="grade"><span class="gl">Form</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gA">A</span></div></div>
+    <p class="line"><span>Star pupil</span> Kai Havertz, top scorer with 7 goals.</p>
+    <p class="line comment"><span>Teacher's comment</span> Top of the class and unbeaten in the last six, though four draws suggest he sometimes settles for a quiet afternoon.</p>
+    <p class="line"><span>Target for next term</span> Turn more of those draws into wins and stay top.</p>
+  </section>
+
+  <section class="report" id="r2">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 2 of 20</p>
+        <h2>Man City</h2>
+      </div>
+      <p class="rp">2nd &middot; 35 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Enzo Maresca</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gA">A</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Form</span><span class="gv gA">A</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gA">A</span></div></div>
+    <p class="line"><span>Star pupil</span> Erling Haaland, 16 goals, the most in the league.</p>
+    <p class="line comment"><span>Teacher's comment</span> Excellent work, and very well behaved, but the back door is left open more often than a team in second should allow.</p>
+    <p class="line"><span>Target for next term</span> Keep more clean sheets (5 so far) and close the three-point gap to Arsenal.</p>
+  </section>
+
+  <section class="report" id="r3">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 3 of 20</p>
+        <h2>Brighton</h2>
+      </div>
+      <p class="rp">3rd &middot; 34 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Fabian Hürzeler</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gA">A</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gA">A</span></div><div class="grade"><span class="gl">Form</span><span class="gv gA">A</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gE">E</span></div></div>
+    <p class="line"><span>Star pupil</span> Pascal Groß, 6 goals and 7 assists.</p>
+    <p class="line comment"><span>Teacher's comment</span> Top of the class with the most goals scored (37) and the fewest conceded (12), but 43 yellow cards suggest he argues with the teacher.</p>
+    <p class="line"><span>Target for next term</span> Cut the bookings and stay in the top four.</p>
+  </section>
+
+  <section class="report" id="r4">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 4 of 20</p>
+        <h2>Leeds</h2>
+      </div>
+      <p class="rp">4th &middot; 30 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Daniel Farke</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gA">A</span></div><div class="grade"><span class="gl">Form</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gA">A</span></div></div>
+    <p class="line"><span>Star pupil</span> Dominic Calvert-Lewin, 10 goals.</p>
+    <p class="line comment"><span>Teacher's comment</span> A quiet, hard-working pupil who has climbed into the top four, helped by a 5-0 win at Hull, and eight clean sheets show he does his defensive homework.</p>
+    <p class="line"><span>Target for next term</span> Stay in the top four.</p>
+  </section>
+
+  <section class="report" id="r5">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 5 of 20</p>
+        <h2>Liverpool</h2>
+      </div>
+      <p class="rp">5th &middot; 30 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Andoni Iraola</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Form</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gD">D</span></div></div>
+    <p class="line"><span>Star pupil</span> Alexander Isak, top scorer with 7 goals from 9.79 xG.</p>
+    <p class="line comment"><span>Teacher's comment</span> Creates more than almost anyone in the class (32.23 xG, third best) but has scored only 24, so the homework is clearly not being finished.</p>
+    <p class="line"><span>Target for next term</span> Turn those chances into goals, starting at Villa tonight.</p>
+  </section>
+
+  <section class="report" id="r6">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 6 of 20</p>
+        <h2>Aston Villa</h2>
+      </div>
+      <p class="rp">6th &middot; 28 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Unai Emery</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Form</span><span class="gv gA">A</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gD">D</span></div></div>
+    <p class="line"><span>Star pupil</span> Nicolas Jackson, 10 goals.</p>
+    <p class="line comment"><span>Teacher's comment</span> The best form in the school, with 14 points from the last six, and he could overtake Liverpool tonight.</p>
+    <p class="line"><span>Target for next term</span> Beat Liverpool tonight and move into the top five.</p>
+  </section>
+
+  <section class="report" id="r7">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 7 of 20</p>
+        <h2>Brentford</h2>
+      </div>
+      <p class="rp">7th &middot; 26 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Keith Andrews</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Form</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gB">B</span></div></div>
+    <p class="line"><span>Star pupil</span> Keane Lewis-Potter, top scorer with 5 goals.</p>
+    <p class="line comment"><span>Teacher's comment</span> Solid and steady, with seven clean sheets, but eight draws show a fondness for sharing the marks rather than winning them.</p>
+    <p class="line"><span>Target for next term</span> Turn some of those draws into wins.</p>
+  </section>
+
+  <section class="report" id="r8">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 8 of 20</p>
+        <h2>Chelsea</h2>
+      </div>
+      <p class="rp">8th &middot; 26 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Xabi Alonso</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Form</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gC">C</span></div></div>
+    <p class="line"><span>Star pupil</span> João Pedro, 8 goals and 3 assists in just 614 minutes.</p>
+    <p class="line comment"><span>Teacher's comment</span> Scores freely (33 goals) but lets in almost as many (30), like a pupil who finishes the test quickly and forgets to check it.</p>
+    <p class="line"><span>Target for next term</span> Tighten up at the back.</p>
+  </section>
+
+  <section class="report" id="r9">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 9 of 20</p>
+        <h2>Newcastle</h2>
+      </div>
+      <p class="rp">9th &middot; 25 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Matthias Jaissle</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Form</span><span class="gv gA">A</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gE">E</span></div></div>
+    <p class="line"><span>Star pupil</span> Harvey Barnes, 8 goals and 4 assists.</p>
+    <p class="line comment"><span>Teacher's comment</span> Wins and losses come in turn, four wins and two defeats in the last six, and 43 yellow cards show a short temper.</p>
+    <p class="line"><span>Target for next term</span> String some wins together and calm down.</p>
+  </section>
+
+  <section class="report" id="r10">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 10 of 20</p>
+        <h2>Hull City</h2>
+      </div>
+      <p class="rp">10th &middot; 25 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Sergej Jakirović</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Form</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gE">E</span></div></div>
+    <p class="line"><span>Star pupil</span> Oli McBurnie, 7 goals and 4 assists.</p>
+    <p class="line comment"><span>Teacher's comment</span> A plucky newcomer who scores more than his chances suggest, but 55 yellow cards, the most in the league, mean too many trips to see the head.</p>
+    <p class="line"><span>Target for next term</span> Stop the bookings and bounce back from the 5-0 defeat by Leeds.</p>
+  </section>
+
+  <section class="report" id="r11">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 11 of 20</p>
+        <h2>Spurs</h2>
+      </div>
+      <p class="rp">11th &middot; 24 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Roberto De Zerbi</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Form</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gB">B</span></div></div>
+    <p class="line"><span>Star pupil</span> James Maddison, top scorer with 5 goals.</p>
+    <p class="line comment"><span>Teacher's comment</span> Defends well enough, with seven clean sheets, but 19 goals from 25.15 xG shows the finishing needs extra lessons.</p>
+    <p class="line"><span>Target for next term</span> Score more of the chances he creates.</p>
+  </section>
+
+  <section class="report" id="r12">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 12 of 20</p>
+        <h2>Bournemouth</h2>
+      </div>
+      <p class="rp">12th &middot; 23 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Marco Rose</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Form</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gC">C</span></div></div>
+    <p class="line"><span>Star pupil</span> Evanilson, 6 goals and 5 assists.</p>
+    <p class="line comment"><span>Teacher's comment</span> Creates plenty (30.27 xG, fifth best) but has scored only 22, and one win in the last six shows the effort is fading.</p>
+    <p class="line"><span>Target for next term</span> Start finishing chances and pick up wins.</p>
+  </section>
+
+  <section class="report" id="r13">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 13 of 20</p>
+        <h2>Everton</h2>
+      </div>
+      <p class="rp">13th &middot; 19 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> David Moyes</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Form</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gB">B</span></div></div>
+    <p class="line"><span>Star pupil</span> Thierno Barry, 7 goals from 10.0 xG.</p>
+    <p class="line comment"><span>Teacher's comment</span> No wins in the last six, and a 0-0 draw with Man City was a rare tidy page in an otherwise scrappy book.</p>
+    <p class="line"><span>Target for next term</span> Win a game.</p>
+  </section>
+
+  <section class="report" id="r14">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 14 of 20</p>
+        <h2>Nottingham Forest</h2>
+      </div>
+      <p class="rp">14th &middot; 18 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Oliver Glasner</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Form</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gC">C</span></div></div>
+    <p class="line"><span>Star pupil</span> Liam Delap, top scorer with 5 goals.</p>
+    <p class="line comment"><span>Teacher's comment</span> Has failed to score in 8 of 17 games, the most in the league, despite creating 27.74 xG, so the ability is there but the goals are not.</p>
+    <p class="line"><span>Target for next term</span> Turn chances into goals.</p>
+  </section>
+
+  <section class="report" id="r15">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 15 of 20</p>
+        <h2>Sunderland</h2>
+      </div>
+      <p class="rp">15th &middot; 17 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Régis Le Bris</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Form</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gD">D</span></div></div>
+    <p class="line"><span>Star pupil</span> No clear one. Isidor, Brobbey and Le Fée have 3 goals each, the joint most.</p>
+    <p class="line comment"><span>Teacher's comment</span> Hard to beat at times, with six clean sheets, but 16 goals is not enough to climb the class.</p>
+    <p class="line"><span>Target for next term</span> Find a regular goalscorer.</p>
+  </section>
+
+  <section class="report" id="r16">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 16 of 20</p>
+        <h2>Coventry City</h2>
+      </div>
+      <p class="rp">16th &middot; 16 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Frank Lampard</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Form</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gA">A</span></div></div>
+    <p class="line"><span>Star pupil</span> Jack Rudoni, top scorer with 4 goals and 3 assists.</p>
+    <p class="line comment"><span>Teacher's comment</span> The best behaved boy in the class, with only 20 yellow cards, but 37 conceded shows good manners alone will not keep him up.</p>
+    <p class="line"><span>Target for next term</span> Stop conceding and pull clear of the bottom three.</p>
+  </section>
+
+  <section class="report" id="r17">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 17 of 20</p>
+        <h2>Man Utd</h2>
+      </div>
+      <p class="rp">17th &middot; 14 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Mauricio Pochettino</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gB">B</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Form</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gD">D</span></div></div>
+    <p class="line"><span>Star pupil</span> Bruno Fernandes, 7 goals and 5 assists.</p>
+    <p class="line comment"><span>Teacher's comment</span> Creates chances like a top-four pupil (30.95 xG, fourth best) but sits 17th, with 35 conceded and just one clean sheet.</p>
+    <p class="line"><span>Target for next term</span> Keep clean sheets and climb out of the bottom four.</p>
+  </section>
+
+  <section class="report" id="r18">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 18 of 20</p>
+        <h2>Fulham</h2>
+      </div>
+      <p class="rp">18th &middot; 13 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Álvaro Arbeloa</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Form</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gC">C</span></div></div>
+    <p class="line"><span>Star pupil</span> Rodrigo Muniz, top scorer with 4 goals.</p>
+    <p class="line comment"><span>Teacher's comment</span> The lowest scorers in the league with 15 goals, and no wins in the last six, so the report card makes grim reading.</p>
+    <p class="line"><span>Target for next term</span> Score more and win a game.</p>
+  </section>
+
+  <section class="report" id="r19">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 19 of 20</p>
+        <h2>Crystal Palace</h2>
+      </div>
+      <p class="rp">19th &middot; 13 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Thomas Frank</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gD">D</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Form</span><span class="gv gC">C</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gC">C</span></div></div>
+    <p class="line"><span>Star pupil</span> Jean-Philippe Mateta, top scorer with 5 goals in 489 minutes.</p>
+    <p class="line comment"><span>Teacher's comment</span> Has conceded 39, more than anyone, yet three draws in the last six show he has not given up.</p>
+    <p class="line"><span>Target for next term</span> Shore up the defence.</p>
+  </section>
+
+  <section class="report" id="r20">
+    <header class="rh">
+      <div>
+        <p class="rn">Report 20 of 20</p>
+        <h2>Ipswich Town</h2>
+      </div>
+      <p class="rp">20th &middot; 13 points</p>
+    </header>
+    <p class="tutor"><span>Form tutor</span> Sone Aluko, who is in interim charge after Gary O'Neil was sacked on 20 December</p>
+    <div class="grades"><div class="grade"><span class="gl">Attack</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Defence</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Form</span><span class="gv gE">E</span></div><div class="grade"><span class="gl">Behaviour</span><span class="gv gB">B</span></div></div>
+    <p class="line"><span>Star pupil</span> No clear one. Leif Davis and Emersonn have 3 goals each, the joint most.</p>
+    <p class="line comment"><span>Teacher's comment</span> Bottom of the class, with no wins in the last six and a new teacher still being looked for.</p>
+    <p class="line"><span>Target for next term</span> Appoint a permanent head coach and start winning.</p>
+  </section>
+
+  <p class="note">How the grades work: Attack is graded on goals and xG, Defence on goals conceded and clean sheets, Form on points from the last six games, and Behaviour on cards per game.</p>
+
+  <footer>by @tamerton &middot; <a href="https://football.tamertongroup.co.uk">Football Terminal</a> &middot; <a href="/articles/">More articles</a></footer>
+</article>
+</body>
+</html>
