@@ -47,7 +47,21 @@
     hook("renderSquad",sq); hook("renderSpfl",sp); hook("renderSentiment",st);
     sq(); sp(); st();
     mount("shop-overview","premier-league",null,{title:"Premier League shelf"});
-    mountMany("shop-leagues",["premier-league","scotland"]);
+    leagueShops();
+    hook("renderLeagues",leagueShops);
+  }
+
+  /* Leagues tab: Premier League and Scotland shelves, plus the EFL division shelves for any of those divisions shown on the tab. */
+  function leagueShops(){
+    var slot=document.getElementById("shop-leagues"); if(!slot) return;
+    var keys=["premier-league"], grid=document.getElementById("lif-grid");
+    [["eng.2","championship"],["eng.3","league-one"],["eng.4","league-two"]].forEach(function(p){
+      if(grid && grid.querySelector('[id="lif-'+p[0]+'"]')) keys.push(p[1]);
+    });
+    keys.push("scotland");
+    var sig=keys.join(","); if(slot.getAttribute("data-shelves")===sig) return;
+    slot.setAttribute("data-shelves",sig);
+    mountMany(slot,keys);
   }
 
   /* Site-wide shop links · by @tamerton.
@@ -103,11 +117,22 @@
     /* articles: use the kicker and headline only, so a league-wide piece stays on the league shelf */
     var head=""; ["h1",".kicker"].forEach(function(q){ var e=document.querySelector(q); if(e) head+=" "+e.textContent; });
     head=" "+head.toLowerCase().replace(/[^a-z0-9]+/g," ")+" ";
-    var hit=[];
+    /* Collect every club name/alias found (whole words), then drop any match that sits
+       inside a longer match, so "Dundee United" beats "Dundee" and "United", and "Hull City" beats "City". */
+    var found=[];
     for(var k in S){ if(S[k].scope==="league") continue;
       var names=[k.replace(/-/g," "),S[k].name].concat(S[k].aliases||[]);
-      if(names.some(function(n){ n=String(n).toLowerCase().replace(/[^a-z0-9]+/g," ").trim(); return n.length>2 && head.indexOf(" "+n+" ")>=0; }) && hit.indexOf(k)<0) hit.push(k);
+      names.forEach(function(nm){
+        var n=String(nm).toLowerCase().replace(/[^a-z0-9]+/g," ").trim(); if(n.length<=2) return;
+        var needle=" "+n+" ", at=head.indexOf(needle);
+        while(at>=0){ found.push({k:k,s:at+1,e:at+1+n.length,len:n.length}); at=head.indexOf(needle,at+1); }
+      });
     }
+    var hit=[];
+    found.forEach(function(m){
+      var inside=found.some(function(o){ return o.len>m.len && o.s<=m.s && o.e>=m.e; });
+      if(!inside && hit.indexOf(m.k)<0) hit.push(m.k);
+    });
     if(/\bman utd\b|\bmanchester united\b/.test(head) && S["man-united"] && hit.indexOf("man-united")<0) hit.push("man-united");
     if(hit.length>=1 && hit.length<=2 && !/school reports|all 20|every club/.test(head)) return [hit[0]];
     return [/scott|spfl/.test(head)?"scotland":"premier-league"];
