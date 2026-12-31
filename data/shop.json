@@ -1835,6 +1835,137 @@
      "hook": "Fifty classic St Mirren games."
     }
    ]
+  },
+  "championship": {
+   "name": "Championship",
+   "scope": "league",
+   "aliases": [
+    "Championship",
+    "championship",
+    "EFL Championship"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "The Hard Yards: Triumph, Despair and Championship Football",
+     "by": "Nige Tassell",
+     "asin": "1398504483",
+     "img": "/img/shop/championship/the-hard-yards-triumph-despair-and-championship-foot.jpg",
+     "hook": "A season following the ups and downs of the Championship."
+    },
+    {
+     "type": "book",
+     "title": "Winner Takes All",
+     "by": "Aaron Moore",
+     "asin": "1801509611",
+     "img": "/img/shop/championship/winner-takes-all.jpg",
+     "hook": "The history of the Championship play-off final."
+    },
+    {
+     "type": "book",
+     "title": "The Gaffer",
+     "by": "Neil Warnock",
+     "asin": "0755362799",
+     "img": "/img/shop/championship/the-gaffer.jpg",
+     "hook": "The trials and tribulations of a football manager, much of it in the Championship."
+    },
+    {
+     "type": "book",
+     "title": "No Hunger In Paradise",
+     "by": "Michael Calvin",
+     "asin": "1784756113",
+     "img": "/img/shop/championship/no-hunger-in-paradise.jpg",
+     "hook": "The players, the journey and the dream inside football's academies."
+    }
+   ]
+  },
+  "league-one": {
+   "name": "League One",
+   "scope": "league",
+   "aliases": [
+    "League One",
+    "League 1",
+    "league one",
+    "league-one"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "Every Ground: A Logbook for All 92 English League Football Grounds",
+     "by": "Plainkit",
+     "asin": "B0HMJ4RF1Y",
+     "img": "/img/shop/league-one/every-ground-a-logbook-for-all-92-english-league-foo.jpg",
+     "hook": "A 2026/27 logbook for visiting all 92 league grounds."
+    },
+    {
+     "type": "book",
+     "title": "Ninety-Two: A Life in Football Grounds",
+     "by": "Oliver Holt",
+     "asin": "1529452856",
+     "img": "/img/shop/league-one/ninety-two-a-life-in-football-grounds.jpg",
+     "hook": "A life spent travelling to football grounds across England."
+    },
+    {
+     "type": "book",
+     "title": "Hopkin's History of the Football League Volume 3 1966-1992",
+     "by": "Roger Hopkin",
+     "asin": "1905328842",
+     "img": "/img/shop/league-one/hopkins-history-of-the-football-league-volume-3-1966.jpg",
+     "hook": "Season-by-season history of the Football League, 1966 to 1992."
+    },
+    {
+     "type": "book",
+     "title": "Premier, EFL & WSL Football Supporters' Guide & Yearbook 2025-26",
+     "by": "John Robinson",
+     "asin": "1862235449",
+     "img": "/img/shop/league-one/premier-efl-and-wsl-football-supporters-guide-and-ye.jpg",
+     "hook": "A supporters' guide to the 92 Premier League and EFL clubs."
+    }
+   ]
+  },
+  "league-two": {
+   "name": "League Two",
+   "scope": "league",
+   "aliases": [
+    "League Two",
+    "League 2",
+    "league two",
+    "league-two"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "English League Football: The Complete Record 1888-2024",
+     "by": "Ian Laschke",
+     "asin": "1917064896",
+     "img": "/img/shop/league-two/english-league-football-the-complete-record-1888-202.jpg",
+     "hook": "Results and records for every English league club since 1888."
+    },
+    {
+     "type": "book",
+     "title": "Hopkin's History of the Football League and the Premier League Volume 4 1992-2011",
+     "by": "Roger Hopkin",
+     "asin": "1905328923",
+     "img": "/img/shop/league-two/hopkins-history-of-the-football-league-and-the-premi.jpg",
+     "hook": "Season-by-season history from 1992 to 2011."
+    },
+    {
+     "type": "book",
+     "title": "The Nowhere Men",
+     "by": "Michael Calvin",
+     "asin": "0099580268",
+     "img": "/img/shop/league-two/the-nowhere-men.jpg",
+     "hook": "The unknown story of football's talent spotters."
+    },
+    {
+     "type": "book",
+     "title": "Can We Play You Every Week?",
+     "by": "Max Velody",
+     "asin": "1906021473",
+     "img": "/img/shop/league-two/can-we-play-you-every-week.jpg",
+     "hook": "A journey to the heart of all 92 Football League clubs."
+    }
+   ]
   }
  }
 }
