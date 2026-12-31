@@ -1606,6 +1606,235 @@
      "hook": "An unofficial history of Dundee FC."
     }
    ]
+  },
+  "falkirk": {
+   "name": "Falkirk",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Falkirk",
+    "Falkirk FC",
+    "falkirk"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "Falkirk's Finest: The Unofficial History of The Bairns",
+     "by": "Gemma Cairns",
+     "asin": "B0FGCLXLDW",
+     "img": "/img/shop/falkirk/falkirks-finest-the-unofficial-history-of-the-bairns.jpg",
+     "hook": "An unofficial history of Falkirk FC."
+    },
+    {
+     "type": "book",
+     "title": "The Falkirk Bairns 1994-2007",
+     "by": "Michael White",
+     "asin": "1906547009",
+     "img": "/img/shop/falkirk/the-falkirk-bairns-1994-2007.jpg",
+     "hook": "Volume 4 of the history of Falkirk Football Club."
+    },
+    {
+     "type": "book",
+     "title": "The Brockville Bairns Vol 1 1946-1969",
+     "by": "Michael White",
+     "asin": "B00CQ44SXI",
+     "img": "/img/shop/falkirk/the-brockville-bairns-vol-1-1946-1969.jpg",
+     "hook": "An illustrated history of Falkirk FC at Brockville."
+    },
+    {
+     "type": "book",
+     "title": "Falkirk v Alloa Athletic: A History Between Two Clubs",
+     "by": "Stuart Latham",
+     "asin": "1915697220",
+     "img": "/img/shop/falkirk/falkirk-v-alloa-athletic-a-history-between-two-clubs.jpg",
+     "hook": "The history of matches between Falkirk and Alloa."
+    }
+   ]
+  },
+  "kilmarnock": {
+   "name": "Kilmarnock",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Kilmarnock",
+    "Killie",
+    "kilmarnock"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "Come on the Killie: The Unofficial History of Kilmarnock FC",
+     "by": "Scott Murdoch",
+     "asin": "B0H766SH7K",
+     "img": "/img/shop/kilmarnock/come-on-the-killie-the-unofficial-history-of-kilmarn.jpg",
+     "hook": "An unofficial history of Kilmarnock FC."
+    },
+    {
+     "type": "book",
+     "title": "Kilmarnock: Champions of Scotland 1964-65",
+     "by": "Rob Hadgraft",
+     "asin": "1874287872",
+     "img": "/img/shop/kilmarnock/kilmarnock-champions-of-scotland-1964-65.jpg",
+     "hook": "The story of Kilmarnock's Scottish title win."
+    },
+    {
+     "type": "book",
+     "title": "Football, Killie & Me",
+     "by": "John McRobert",
+     "asin": "B0B5KKC1JX",
+     "img": "/img/shop/kilmarnock/football-killie-and-me.jpg",
+     "hook": "A personal journey following Kilmarnock FC."
+    },
+    {
+     "type": "book",
+     "title": "Kilmarnock Football Club (Images of Sport)",
+     "by": "Gordon Allison",
+     "asin": "075242436X",
+     "img": "/img/shop/kilmarnock/kilmarnock-football-club-images-of-sport.jpg",
+     "hook": "Historic photographs of Kilmarnock FC."
+    }
+   ]
+  },
+  "motherwell": {
+   "name": "Motherwell",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Motherwell",
+    "motherwell"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Motherwell FC A3 Calendar 2027",
+     "by": "Official licence",
+     "asin": "1918408254",
+     "img": "/img/shop/motherwell/motherwell-fc-a3-calendar-2027.jpg",
+     "hook": "Official Motherwell wall calendar for 2027."
+    },
+    {
+     "type": "book",
+     "title": "Well Worth A Mention",
+     "by": "Lewis Birrell",
+     "asin": "B0CP66M1F4",
+     "img": "/img/shop/motherwell/well-worth-a-mention.jpg",
+     "hook": "Motherwell's one-game wonders, forgotten men and youth prospects."
+    },
+    {
+     "type": "book",
+     "title": "The Steelmen: A Fan History of Motherwell FC",
+     "by": "Callum Quinn",
+     "asin": "B0FQCCP7S6",
+     "img": "/img/shop/motherwell/the-steelmen-a-fan-history-of-motherwell-fc.jpg",
+     "hook": "A fan's history of Motherwell."
+    },
+    {
+     "type": "book",
+     "title": "Motherwell: Champions of Scotland 1931-32",
+     "by": "Alex Smith",
+     "asin": "1905328540",
+     "img": "/img/shop/motherwell/motherwell-champions-of-scotland-1931-32.jpg",
+     "hook": "The story of Motherwell's Scottish title win."
+    },
+    {
+     "type": "book",
+     "title": "Motherwell F.C.: The Steelmen's Legacy",
+     "by": "Gigi Romano",
+     "asin": "1923484052",
+     "img": "/img/shop/motherwell/motherwell-f-c-the-steelmens-legacy.jpg",
+     "hook": "The legacy of the Steelmen."
+    }
+   ]
+  },
+  "st-johnstone": {
+   "name": "St Johnstone",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "St Johnstone",
+    "St. Johnstone",
+    "st johnstone",
+    "st-johnstone"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "The Saints: The Unofficial History of St Johnstone FC",
+     "by": "Andrew Lennie",
+     "asin": "B0GPPHQ19Q",
+     "img": "/img/shop/st-johnstone/the-saints-the-unofficial-history-of-st-johnstone-fc.jpg",
+     "hook": "An unofficial history of St Johnstone."
+    },
+    {
+     "type": "book",
+     "title": "Matches in Dispatches",
+     "by": "Alastair Blair & Brian Doyle",
+     "asin": "B0CNVSSVSL",
+     "img": "/img/shop/st-johnstone/matches-in-dispatches.jpg",
+     "hook": "Seventy-five of the greatest games in St Johnstone's history."
+    },
+    {
+     "type": "book",
+     "title": "Hagiography: The Great Saints",
+     "by": "Alastair Blair & Brian Doyle",
+     "asin": "B0B4FV3C21",
+     "img": "/img/shop/st-johnstone/hagiography-the-great-saints.jpg",
+     "hook": "The 60 finest players, managers and officials in St Johnstone's history."
+    },
+    {
+     "type": "book",
+     "title": "Make Mine a Double: The Lockdown Legends",
+     "by": "Ed Hodge",
+     "asin": "1913759024",
+     "img": "/img/shop/st-johnstone/make-mine-a-double-the-lockdown-legends.jpg",
+     "hook": "St Johnstone's cup-winning 2020-21 season."
+    }
+   ]
+  },
+  "st-mirren": {
+   "name": "St Mirren",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "St Mirren",
+    "St. Mirren",
+    "st mirren",
+    "st-mirren"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "St Mirren FC A3 Calendar 2027",
+     "by": "Official licence",
+     "asin": "1918408262",
+     "img": "/img/shop/st-mirren/st-mirren-fc-a3-calendar-2027.jpg",
+     "hook": "Official St Mirren wall calendar for 2027."
+    },
+    {
+     "type": "book",
+     "title": "Saints and Sinners: The Unofficial History of St Mirren F.C.",
+     "by": "Euan Ferguson",
+     "asin": "B0FG2PXWMB",
+     "img": "/img/shop/st-mirren/saints-and-sinners-the-unofficial-history-of-st-mirr.jpg",
+     "hook": "An unofficial history of St Mirren."
+    },
+    {
+     "type": "book",
+     "title": "100 Great Saints",
+     "by": "Alastair McLachlan",
+     "asin": "0955312612",
+     "img": "/img/shop/st-mirren/100-great-saints.jpg",
+     "hook": "St Mirren heroes of the past six decades."
+    },
+    {
+     "type": "book",
+     "title": "Match of the Day: 50 Classic St Mirren Games",
+     "by": "Alastair MacLachlan",
+     "asin": "0955312671",
+     "img": "/img/shop/st-mirren/match-of-the-day-50-classic-st-mirren-games.jpg",
+     "hook": "Fifty classic St Mirren games."
+    }
+   ]
   }
  }
 }
