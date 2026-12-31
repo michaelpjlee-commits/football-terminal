@@ -850,6 +850,467 @@
      "hook": "The Bees' journey from humble beginnings to the Premier League."
     }
    ]
+  },
+  "bournemouth": {
+   "name": "Bournemouth",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Bournemouth",
+    "AFC Bournemouth",
+    "bournemouth"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "AFC Bournemouth 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1917538715",
+     "img": "/img/shop/bournemouth/afc-bournemouth-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Bournemouth AFC Annual 2027",
+     "by": "AFC Bournemouth",
+     "asin": "1918408009",
+     "img": "/img/shop/bournemouth/bournemouth-afc-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Anything is Possible",
+     "by": "Michael Dunne",
+     "asin": "1801507066",
+     "img": "/img/shop/bournemouth/anything-is-possible.jpg",
+     "hook": "AFC Bournemouth's Championship-winning season."
+    },
+    {
+     "type": "book",
+     "title": "The Complete History of AFC Bournemouth",
+     "by": "Conor Byrne",
+     "asin": "B0HQBSXJXQ",
+     "img": "/img/shop/bournemouth/the-complete-history-of-afc-bournemouth.jpg",
+     "hook": "The Cherries' journey through glory, relegation and revival."
+    }
+   ]
+  },
+  "crystal-palace": {
+   "name": "Crystal Palace",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Crystal Palace",
+    "Palace",
+    "palace"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Crystal Palace FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "191753874X",
+     "img": "/img/shop/crystal-palace/crystal-palace-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Crystal Palace Annual 2027",
+     "by": "Crystal Palace FC",
+     "asin": "1918408033",
+     "img": "/img/shop/crystal-palace/crystal-palace-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "The Team that Could Have Been",
+     "by": "Stephen Brandt",
+     "asin": "1801506639",
+     "img": "/img/shop/crystal-palace/the-team-that-could-have-been.jpg",
+     "hook": "The rise and fall of Crystal Palace's team of the 80s."
+    },
+    {
+     "type": "book",
+     "title": "Crystal Palace on This Day",
+     "by": "Neil McSteen",
+     "asin": "190541126X",
+     "img": "/img/shop/crystal-palace/crystal-palace-on-this-day.jpg",
+     "hook": "History, facts and figures from every day of the year."
+    },
+    {
+     "type": "book",
+     "title": "The Longest Road to Leipzig",
+     "by": "Ben Wilson",
+     "asin": "B0HFBC3987",
+     "img": "/img/shop/crystal-palace/the-longest-road-to-leipzig.jpg",
+     "hook": "One Palace fan's journey to the European final."
+    }
+   ]
+  },
+  "fulham": {
+   "name": "Fulham",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Fulham",
+    "fulham"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Fulham FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1917538766",
+     "img": "/img/shop/fulham/fulham-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "book",
+     "title": "The Great Adventure",
+     "by": "Tony Banks",
+     "asin": "1801505020",
+     "img": "/img/shop/fulham/the-great-adventure.jpg",
+     "hook": "Al-Fayed's rollercoaster ride with Fulham."
+    },
+    {
+     "type": "book",
+     "title": "Fulham: The Complete Record",
+     "by": "Dennis Turner",
+     "asin": "1780911327",
+     "img": "/img/shop/fulham/fulham-the-complete-record.jpg",
+     "hook": "A complete record of Fulham's matches and players."
+    },
+    {
+     "type": "book",
+     "title": "The Fulham Chronicle",
+     "by": "Gigi Romano",
+     "asin": "B0GWWQ7S5P",
+     "img": "/img/shop/fulham/the-fulham-chronicle.jpg",
+     "hook": "From St Andrew's to the modern game: the story of Fulham."
+    }
+   ]
+  },
+  "nottingham-forest": {
+   "name": "Nottingham Forest",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Nott'm Forest",
+    "Nottingham Forest",
+    "Forest",
+    "forest"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Nottingham Forest FC Official 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1835278981",
+     "img": "/img/shop/nottingham-forest/nottingham-forest-fc-official-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "book",
+     "title": "Clough: The Autobiography",
+     "by": "Brian Clough",
+     "asin": "0552140031",
+     "img": "/img/shop/nottingham-forest/clough-the-autobiography.jpg",
+     "hook": "Brian Clough on his career, including the two European Cups with Forest."
+    },
+    {
+     "type": "book",
+     "title": "Trailblazers",
+     "by": "Matthew Oldroyd",
+     "asin": "1801509336",
+     "img": "/img/shop/nottingham-forest/trailblazers.jpg",
+     "hook": "The ground-breaking history of Nottingham Forest."
+    },
+    {
+     "type": "book",
+     "title": "Forever Forest",
+     "by": "Don Wright",
+     "asin": "1445661314",
+     "img": "/img/shop/nottingham-forest/forever-forest.jpg",
+     "hook": "The official 150th anniversary history of Forest."
+    },
+    {
+     "type": "book",
+     "title": "Got That Lovin' Feelin'",
+     "by": "Warren Turner",
+     "asin": "1801501920",
+     "img": "/img/shop/nottingham-forest/got-that-lovin-feelin.jpg",
+     "hook": "Forest's story of turmoil and triumph, from Clark to Cooper."
+    }
+   ]
+  },
+  "leeds": {
+   "name": "Leeds",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Leeds",
+    "Leeds United",
+    "leeds united",
+    "leeds"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Leeds United FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1807201740",
+     "img": "/img/shop/leeds/leeds-united-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Leeds United Annual 2027",
+     "by": "Leeds United FC",
+     "asin": "1918408092",
+     "img": "/img/shop/leeds/leeds-united-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "And it was Beautiful",
+     "by": "Phil Hay",
+     "asin": "1841885177",
+     "img": "/img/shop/leeds/and-it-was-beautiful.jpg",
+     "hook": "Leeds United in the era of Marcelo Bielsa."
+    },
+    {
+     "type": "book",
+     "title": "100 Years of Leeds United: 1919-2019",
+     "by": "Daniel Chapman",
+     "asin": "1785786350",
+     "img": "/img/shop/leeds/100-years-of-leeds-united-1919-2019.jpg",
+     "hook": "A century of Leeds United."
+    },
+    {
+     "type": "book",
+     "title": "Revie's Boys",
+     "by": "Ian Hall",
+     "asin": "1836802803",
+     "img": "/img/shop/leeds/revies-boys.jpg",
+     "hook": "The lost hope of glory, glory Leeds United under Don Revie."
+    }
+   ]
+  },
+  "sunderland": {
+   "name": "Sunderland",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Sunderland",
+    "Sunderland AFC",
+    "sunderland"
+   ],
+   "items": [
+    {
+     "type": "gift",
+     "title": "Sunderland Annual 2027",
+     "by": "Sunderland AFC",
+     "asin": "1918408157",
+     "img": "/img/shop/sunderland/sunderland-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Sunderland AFC: The Definitive History",
+     "by": "Rob Mason",
+     "asin": "1837731985",
+     "img": "/img/shop/sunderland/sunderland-afc-the-definitive-history.jpg",
+     "hook": "The definitive history of Sunderland AFC."
+    },
+    {
+     "type": "book",
+     "title": "Stokoe, Sunderland and 73",
+     "by": "Lance Hardy",
+     "asin": "1399601830",
+     "img": "/img/shop/sunderland/stokoe-sunderland-and-73.jpg",
+     "hook": "The story of the greatest FA Cup final shock of all time."
+    },
+    {
+     "type": "book",
+     "title": "The Gaffers",
+     "by": "Rob Mason",
+     "asin": "1917962096",
+     "img": "/img/shop/sunderland/the-gaffers.jpg",
+     "hook": "Sunderland AFC's managers through the decades."
+    },
+    {
+     "type": "book",
+     "title": "Sunderland Match of My Life",
+     "by": "Rob Mason",
+     "asin": "1908051736",
+     "img": "/img/shop/sunderland/sunderland-match-of-my-life.jpg",
+     "hook": "Legendary Black Cats relive their favourite games."
+    }
+   ]
+  },
+  "coventry": {
+   "name": "Coventry",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Coventry City",
+    "Coventry",
+    "coventry"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Coventry City FC Past & Present A3 Calendar 2027",
+     "by": "Official licence",
+     "asin": "1918410860",
+     "img": "/img/shop/coventry/coventry-city-fc-past-and-present-a3-calendar-2027.jpg",
+     "hook": "Coventry City past and present in a 2027 A3 wall calendar."
+    },
+    {
+     "type": "book",
+     "title": "Back at Last",
+     "by": "Richard Chamberlain",
+     "asin": "1836805241",
+     "img": "/img/shop/coventry/back-at-last.jpg",
+     "hook": "How Coventry City finally returned to the Premier League."
+    },
+    {
+     "type": "book",
+     "title": "Coventry City Greatest Games",
+     "by": "Michael Keane",
+     "asin": "1836803125",
+     "img": "/img/shop/coventry/coventry-city-greatest-games.jpg",
+     "hook": "The Sky Blues' fifty finest matches."
+    },
+    {
+     "type": "book",
+     "title": "When The Sky Was Blue",
+     "by": "Rich Chamberlain",
+     "asin": "1801504628",
+     "img": "/img/shop/coventry/when-the-sky-was-blue.jpg",
+     "hook": "The inside story of Coventry City's Premier League years."
+    },
+    {
+     "type": "book",
+     "title": "Sky Blue Heroes",
+     "by": "Steve Phelps",
+     "asin": "1785310208",
+     "img": "/img/shop/coventry/sky-blue-heroes.jpg",
+     "hook": "The inside story of Coventry City's 1987 FA Cup win."
+    }
+   ]
+  },
+  "hull": {
+   "name": "Hull City",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Hull City",
+    "Hull",
+    "hull"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "Hull City: A History",
+     "by": "David Goodman",
+     "asin": "1445616580",
+     "img": "/img/shop/hull/hull-city-a-history.jpg",
+     "hook": "A history of Hull City AFC."
+    },
+    {
+     "type": "book",
+     "title": "The Decade: Ten Years That Transformed Hull City AFC",
+     "by": "Richard Gardham",
+     "asin": "109152548X",
+     "img": "/img/shop/hull/the-decade-ten-years-that-transformed-hull-city-afc.jpg",
+     "hook": "Ten years that transformed the Tigers."
+    },
+    {
+     "type": "book",
+     "title": "Swerve East: The History of Hull City AFC",
+     "by": "Jack Davies",
+     "asin": "B0G4K4GKCS",
+     "img": "/img/shop/hull/swerve-east-the-history-of-hull-city-afc.jpg",
+     "hook": "The history of Hull City AFC."
+    },
+    {
+     "type": "book",
+     "title": "Deano: Beyond The Final Whistle",
+     "by": "Dean Windass & Phil Marshall",
+     "asin": "1801506957",
+     "img": "/img/shop/hull/deano-beyond-the-final-whistle.jpg",
+     "hook": "The Hull City hero's own story."
+    },
+    {
+     "type": "book",
+     "title": "Hull City: The Unofficial History",
+     "by": "John Tidy",
+     "asin": "B0HCM3B1R9",
+     "img": "/img/shop/hull/hull-city-the-unofficial-history.jpg",
+     "hook": "An unofficial history of Hull City AFC."
+    }
+   ]
+  },
+  "ipswich": {
+   "name": "Ipswich",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Ipswich Town",
+    "Ipswich",
+    "ipswich"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "The Official Blues Calendar 2027",
+     "by": "Official licence",
+     "asin": "1917962258",
+     "img": "/img/shop/ipswich/the-official-blues-calendar-2027.jpg",
+     "hook": "Official Ipswich Town wall calendar for 2027."
+    },
+    {
+     "type": "gift",
+     "title": "The Official Blues Annual 2027",
+     "by": "Ipswich Town FC",
+     "asin": "1917962177",
+     "img": "/img/shop/ipswich/the-official-blues-annual-2027.jpg",
+     "hook": "The club's official annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Ipswich Town: A History",
+     "by": "Susan Gardiner",
+     "asin": "1445617234",
+     "img": "/img/shop/ipswich/ipswich-town-a-history.jpg",
+     "hook": "A history of Ipswich Town."
+    },
+    {
+     "type": "book",
+     "title": "Ipswich Town: The Glory Years 1960-1982",
+     "by": "Susan Gardiner",
+     "asin": "139812303X",
+     "img": "/img/shop/ipswich/ipswich-town-the-glory-years-1960-1982.jpg",
+     "hook": "From Ramsey to Robson: Ipswich Town's glory years."
+    },
+    {
+     "type": "book",
+     "title": "Ipswich Town: The 1978 FA Cup Story",
+     "by": "Mel Henderson",
+     "asin": "1780913699",
+     "img": "/img/shop/ipswich/ipswich-town-the-1978-fa-cup-story.jpg",
+     "hook": "How Ipswich won the FA Cup in 1978."
+    },
+    {
+     "type": "book",
+     "title": "Ipswich Town FC: The 1960s",
+     "by": "Terry Hunt",
+     "asin": "1780913923",
+     "img": "/img/shop/ipswich/ipswich-town-fc-the-1960s.jpg",
+     "hook": "Ipswich Town in the 1960s, from Ramsey to Robson."
+    }
+   ]
   }
  }
 }
