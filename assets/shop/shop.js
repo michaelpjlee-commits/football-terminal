@@ -56,7 +56,7 @@
     var slot=document.getElementById("shop-leagues"); if(!slot) return;
     var keys=["premier-league"], grid=document.getElementById("lif-grid");
     [["eng.2","championship"],["eng.3","league-one"],["eng.4","league-two"]].forEach(function(p){
-      if(grid && grid.querySelector('[id="lif-'+p[0]+'"]')) keys.push(p[1]);
+      if(grid && grid.querySelector('[id="lif-'+p[0].replace(".","-")+'"]')) keys.push(p[1]);
     });
     keys.push("scotland");
     var sig=keys.join(","); if(slot.getAttribute("data-shelves")===sig) return;
