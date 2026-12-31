@@ -1311,6 +1311,301 @@
      "hook": "Ipswich Town in the 1960s, from Ramsey to Robson."
     }
    ]
+  },
+  "rangers": {
+   "name": "Rangers",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Rangers",
+    "rangers"
+   ],
+   "items": [
+    {
+     "type": "gift",
+     "title": "Rangers Annual 2027",
+     "by": "Rangers FC",
+     "asin": "1917522991",
+     "img": "/img/shop/rangers/rangers-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "My Rangers",
+     "by": "Graeme Souness",
+     "asin": "024182009X",
+     "img": "/img/shop/rangers/my-rangers.jpg",
+     "hook": "Souness on how he changed Rangers and Scottish football."
+    },
+    {
+     "type": "book",
+     "title": "Dear Scotland",
+     "by": "Ally McCoist",
+     "asin": "1399739611",
+     "img": "/img/shop/rangers/dear-scotland.jpg",
+     "hook": "The football autobiography of the Rangers and Scotland legend."
+    },
+    {
+     "type": "book",
+     "title": "The Rangers Shirt: The Official History",
+     "by": "David Graham & John Smith",
+     "asin": "1913412555",
+     "img": "/img/shop/rangers/the-rangers-shirt-the-official-history.jpg",
+     "hook": "The official history of the Rangers shirt."
+    },
+    {
+     "type": "book",
+     "title": "Rangers FC in the 1980s: The Players' Stories",
+     "by": "Alistair Aird",
+     "asin": "1836802137",
+     "img": "/img/shop/rangers/rangers-fc-in-the-1980s-the-players-stories.jpg",
+     "hook": "Rangers in the 1980s, told by the players."
+    }
+   ]
+  },
+  "aberdeen": {
+   "name": "Aberdeen",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Aberdeen",
+    "aberdeen"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "Simmy: Tackling Life with Aberdeen and Fergie",
+     "by": "Neil Simpson & Neil Drysdale",
+     "asin": "1836803028",
+     "img": "/img/shop/aberdeen/simmy-tackling-life-with-aberdeen-and-fergie.jpg",
+     "hook": "Neil Simpson on life with Aberdeen and Fergie."
+    },
+    {
+     "type": "book",
+     "title": "Aberdeen's Golden Era: The Sir Alex Ferguson Years",
+     "by": "Kevin Stirling",
+     "asin": "1801507562",
+     "img": "/img/shop/aberdeen/aberdeens-golden-era-the-sir-alex-ferguson-years.jpg",
+     "hook": "The Dons' golden era under Sir Alex Ferguson."
+    },
+    {
+     "type": "book",
+     "title": "Red Redemption",
+     "by": "Ryan Crombie",
+     "asin": "1836804156",
+     "img": "/img/shop/aberdeen/red-redemption.jpg",
+     "hook": "How Aberdeen ended a 35-year wait for Scottish Cup glory."
+    },
+    {
+     "type": "book",
+     "title": "Fergie Rises",
+     "by": "Michael Grant",
+     "asin": "1915359171",
+     "img": "/img/shop/aberdeen/fergie-rises.jpg",
+     "hook": "How Britain's greatest football manager was made at Aberdeen."
+    },
+    {
+     "type": "book",
+     "title": "Aberdeen Greatest Games",
+     "by": "Kevin Stirling",
+     "asin": "1785313029",
+     "img": "/img/shop/aberdeen/aberdeen-greatest-games.jpg",
+     "hook": "The Dons' fifty finest matches."
+    }
+   ]
+  },
+  "hearts": {
+   "name": "Hearts",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Heart of Midlothian",
+    "Hearts",
+    "hearts"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Heart of Midlothian FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1917538774",
+     "img": "/img/shop/hearts/heart-of-midlothian-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Hearts Annual 2027",
+     "by": "Heart of Midlothian FC",
+     "asin": "1918408076",
+     "img": "/img/shop/hearts/hearts-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Heart of Midlothian F.C.: The Story of the Maroons",
+     "by": "Euan Ferguson",
+     "asin": "B0FXQ5G377",
+     "img": "/img/shop/hearts/heart-of-midlothian-f-c-the-story-of-the-maroons.jpg",
+     "hook": "The story of the Maroons."
+    },
+    {
+     "type": "book",
+     "title": "Hearts On This Day",
+     "by": "Steve Weddell",
+     "asin": "1785311840",
+     "img": "/img/shop/hearts/hearts-on-this-day.jpg",
+     "hook": "History, facts and figures from every day of the year."
+    },
+    {
+     "type": "book",
+     "title": "Heart of Midlothian: We're in Safe Hands",
+     "by": "Grant Young",
+     "asin": "180150928X",
+     "img": "/img/shop/hearts/heart-of-midlothian-were-in-safe-hands.jpg",
+     "hook": "Moments in the history of Hearts."
+    }
+   ]
+  },
+  "hibernian": {
+   "name": "Hibernian",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Hibernian",
+    "Hibs",
+    "hibernian",
+    "hibs"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Hibernian FC Legends 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1917538782",
+     "img": "/img/shop/hibernian/hibernian-fc-legends-2027-a3-wall-calendar.jpg",
+     "hook": "Official Hibernian legends calendar for 2027."
+    },
+    {
+     "type": "book",
+     "title": "Hibernian Heroes",
+     "by": "Isaac Callan",
+     "asin": "1836804350",
+     "img": "/img/shop/hibernian/hibernian-heroes.jpg",
+     "hook": "The team that ended 114 years of hurt."
+    },
+    {
+     "type": "book",
+     "title": "The Story so Far: 150 Years of Hibernian Football Club",
+     "by": "Tom Wright",
+     "asin": "1804252522",
+     "img": "/img/shop/hibernian/the-story-so-far-150-years-of-hibernian-football-clu.jpg",
+     "hook": "150 years of Hibernian."
+    },
+    {
+     "type": "book",
+     "title": "Hibs at 150",
+     "by": "Aidan Smith",
+     "asin": "1913759253",
+     "img": "/img/shop/hibernian/hibs-at-150.jpg",
+     "hook": "Down the slope with football's great pioneers."
+    },
+    {
+     "type": "book",
+     "title": "Hibernian FC On This Day",
+     "by": "Ian Colquhoun & Bobby Sinnet",
+     "asin": "178531078X",
+     "img": "/img/shop/hibernian/hibernian-fc-on-this-day.jpg",
+     "hook": "History, facts and figures from every day of the year."
+    }
+   ]
+  },
+  "dundee-united": {
+   "name": "Dundee United",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Dundee United",
+    "dundee united",
+    "dundee-united"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "Dundee United On This Day",
+     "by": "Mark Poole",
+     "asin": "1785316184",
+     "img": "/img/shop/dundee-united/dundee-united-on-this-day.jpg",
+     "hook": "History, facts and figures from every day of the year."
+    },
+    {
+     "type": "book",
+     "title": "Dundee United: Champions of Scotland 1982-83",
+     "by": "Peter Rundo",
+     "asin": "1874287996",
+     "img": "/img/shop/dundee-united/dundee-united-champions-of-scotland-1982-83.jpg",
+     "hook": "The story of Dundee United's Scottish title win."
+    },
+    {
+     "type": "book",
+     "title": "Jim McLean: Dundee United Legend",
+     "by": "Steve Finan",
+     "asin": "1845358244",
+     "img": "/img/shop/dundee-united/jim-mclean-dundee-united-legend.jpg",
+     "hook": "The life of the manager who led United to the title and Europe."
+    },
+    {
+     "type": "book",
+     "title": "Dundee v Dundee United: The Dundee Derby",
+     "by": "Tom Bailey",
+     "asin": "B0GQH3WQMC",
+     "img": "/img/shop/dundee-united/dundee-v-dundee-united-the-dundee-derby.jpg",
+     "hook": "The history of the Dundee derby."
+    }
+   ]
+  },
+  "dundee": {
+   "name": "Dundee",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Dundee",
+    "Dundee FC",
+    "dundee"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Dundee FC A3 Calendar 2027",
+     "by": "Official licence",
+     "asin": "1918408246",
+     "img": "/img/shop/dundee/dundee-fc-a3-calendar-2027.jpg",
+     "hook": "Official Dundee FC wall calendar for 2027."
+    },
+    {
+     "type": "book",
+     "title": "Dundee FC on This Day",
+     "by": "Kenny Ross",
+     "asin": "1785313231",
+     "img": "/img/shop/dundee/dundee-fc-on-this-day.jpg",
+     "hook": "History, facts and figures from every day of the year."
+    },
+    {
+     "type": "book",
+     "title": "Dundee: Champions of Scotland 1961-62",
+     "by": "Kenny Ross",
+     "asin": "1874287864",
+     "img": "/img/shop/dundee/dundee-champions-of-scotland-1961-62.jpg",
+     "hook": "The story of Dundee's Scottish title win."
+    },
+    {
+     "type": "book",
+     "title": "Dundee FC: The Unofficial History",
+     "by": "Steve Cahill",
+     "asin": "B0HCTJJ77Q",
+     "img": "/img/shop/dundee/dundee-fc-the-unofficial-history.jpg",
+     "hook": "An unofficial history of Dundee FC."
+    }
+   ]
   }
  }
 }
