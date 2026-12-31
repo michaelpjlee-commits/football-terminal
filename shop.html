@@ -31,6 +31,26 @@ main{padding:18px 22px 40px;max-width:1400px;margin:0 auto}
 .chips a{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none;background:var(--panel)}
 .chips a:hover{border-color:var(--green);color:var(--green)}
 .chips .n{color:var(--dim);margin-left:6px}
+.chips button{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:6px 13px;background:var(--panel);cursor:pointer;transition:border-color .2s,color .2s,box-shadow .2s}
+.chips button:hover{border-color:var(--gold);color:var(--gold)}
+.chips button.on{border-color:var(--gold);color:#1b1200;background:linear-gradient(180deg,#ffd766,#ffb21f);box-shadow:0 0 12px rgba(255,190,50,.55);font-weight:700}
+.chips button.on .n{color:#4a3500}
+.hero{position:relative;overflow:hidden;border:1px solid rgba(255,190,50,.45);border-radius:10px;padding:26px 24px 20px;margin:4px 0 18px;
+  background:radial-gradient(ellipse at 15% 0%,rgba(255,190,50,.16),transparent 55%),radial-gradient(ellipse at 90% 100%,rgba(0,255,156,.10),transparent 55%),linear-gradient(180deg,#0d141b,#070b0f)}
+.hero::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,#ffc940,var(--green),#ffc940,transparent)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,201,64,.035) 0 1px,transparent 1px 3px)}
+.hero-kicker{font-family:var(--mono);font-size:11px;letter-spacing:.28em;color:var(--gold);margin:0 0 8px}
+.hero h2{margin:0;font-family:var(--mono);font-size:clamp(28px,5vw,52px);letter-spacing:.14em;font-weight:700;color:#fff;text-shadow:0 0 18px rgba(255,190,50,.55),0 0 2px rgba(255,220,130,.8)}
+.hero h2 span{color:var(--gold)}
+.hero .intro{margin:10px 0 0}
+.hero-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--dim)}
+.hero-stats b{color:var(--green);font-weight:600}
+.hero-stats span{border:1px solid var(--line);border-radius:4px;padding:4px 9px;background:rgba(5,7,10,.5)}
+.feat{margin:0 0 8px}
+.feat .tshop{border-color:rgba(255,190,50,.4)}
+.feat .tshop::before{background:linear-gradient(90deg,transparent,#ffc940,transparent)}
+.feat .tshop-sig{background:var(--gold);box-shadow:0 0 10px rgba(255,190,50,.55)}
+.chips-label{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--dim);margin:18px 0 0;text-transform:uppercase}
 .sec{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--dim);margin:26px 0 0;text-transform:uppercase}
 footer{padding:20px 22px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;color:var(--dim);text-align:center}
 footer a{color:var(--green);text-decoration:none}
@@ -39,13 +59,19 @@ footer a{color:var(--green);text-decoration:none}
 <body>
 <header>
   <div class="brand"><a class="logo" href="/">FT</a><div><h1>Club Shops</h1><small>FOOTBALL TERMINAL · by <a href="https://x.com/tamerton" target="_blank" rel="noopener">@tamerton</a></small></div></div>
-  <nav class="links"><a href="/">&#9666; Terminal</a><a href="/articles/">Articles</a></nav>
+  <nav class="links"><a href="/">&#9666; Terminal</a><a href="/articles/">Articles</a><a class="tshop-nav" href="/shop.html" aria-current="page" aria-label="Shop"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M6 8h12l1 12H5L6 8z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>SHOP</span></a></nav>
 </header>
 <main>
-  <p class="intro"><b>Reads and gear, club by club.</b> Player and manager autobiographies, club histories, 2027 calendars and official annuals, hand-picked for each club and league. Every pick opens on Amazon UK.</p>
-  <div class="chips" id="chips"></div>
+  <section class="hero">
+    <p class="hero-kicker">&#9635; FOOTBALL TERMINAL &middot; CLUB SHOPS</p>
+    <h2>THE TERMINAL <span>SHOP</span></h2>
+    <p class="intro"><b>Reads and gear, club by club.</b> Player and manager autobiographies, club histories, 2027 calendars and official annuals, hand-picked for each club and league. Every pick opens on Amazon UK.</p>
+    <div class="hero-stats" id="hero-stats"></div>
+  </section>
+  <div class="feat" id="featured"></div>
+  <p class="chips-label">&gt; Choose a club or league</p>
+  <div class="chips" id="chips" role="group" aria-label="Filter by club or league"></div>
   <div id="clubs"></div>
-  <p class="sec">Leagues</p>
   <div id="leagues"></div>
 </main>
 <footer>As an Amazon Associate, @tamerton earns from qualifying purchases. · <a href="/">Football Terminal</a></footer>
@@ -53,10 +79,36 @@ footer a{color:var(--green);text-decoration:none}
 <script>
 TamShop.load().then(function(d){
   if(!d) { document.getElementById("clubs").innerHTML='<p class="intro">The shop is restocking. Try again shortly.</p>'; return; }
-  var S=d.shops, ks=Object.keys(S), clubs=ks.filter(function(k){return S[k].scope!=="league";}), lg=ks.filter(function(k){return S[k].scope==="league";});
-  document.getElementById("chips").innerHTML=clubs.concat(lg).map(function(k){return '<a href="#shop-'+k+'">'+S[k].name+'<span class="n">'+S[k].items.length+'</span></a>';}).join("");
-  TamShop.mountMany("clubs",clubs,{hub:true}); TamShop.mountMany("leagues",lg,{hub:true});
-  if(location.hash) setTimeout(function(){ var e=document.querySelector(location.hash); if(e) e.scrollIntoView(); },80);
+  var S=d.shops, ks=Object.keys(S), clubs=ks.filter(function(k){return S[k].scope!=="league";}), lg=ks.filter(function(k){return S[k].scope==="league";}), all=clubs.concat(lg);
+  var nItems=ks.reduce(function(n,k){return n+(S[k].items||[]).length;},0);
+  var nBooks=ks.reduce(function(n,k){return n+(S[k].items||[]).filter(function(i){return i.type==="book";}).length;},0);
+  document.getElementById("hero-stats").innerHTML='<span><b>'+clubs.length+'</b> CLUB SHOPS</span><span><b>'+lg.length+'</b> LEAGUE SHELVES</span><span><b>'+nItems+'</b> PICKS</span><span><b>'+nBooks+'</b> BOOKS</span>';
+  /* Featured: one pick from each shop, calendars and books first, up to six. */
+  var feat=[], order=["calendar","book","gift","shirt","print"];
+  for(var r=0; feat.length<6 && r<8; r++){
+    all.forEach(function(k){
+      if(feat.length>=6) return;
+      var its=(S[k].items||[]).slice().sort(function(a,b){return order.indexOf(a.type)-order.indexOf(b.type);});
+      var it=its[r]; if(it && !feat.some(function(f){return f.it.asin===it.asin;})) feat.push({k:k,it:it});
+    });
+  }
+  var card=function(f,i){ var t=f.it.type||"book";
+    return '<a class="tshop-card t-'+t+'" href="https://www.amazon.co.uk/dp/'+encodeURIComponent(f.it.asin)+'?tag='+encodeURIComponent(d.tag||"tamertonshop-21")+'" target="_blank" rel="sponsored nofollow noopener" style="--i:'+i+'">'+
+      '<span class="tshop-cover"><img src="'+f.it.img+'" alt="'+String(f.it.title).replace(/"/g,"&quot;")+' cover" loading="lazy" width="160" height="240"></span>'+
+      '<span class="tshop-tag">'+S[f.k].name.toUpperCase()+'</span><span class="tshop-title">'+f.it.title+'</span>'+(f.it.by?'<span class="tshop-by">'+f.it.by+'</span>':'')+
+      '<span class="tshop-cta">VIEW ON AMAZON <b>&#9656;</b></span></a>'; };
+  if(feat.length) document.getElementById("featured").innerHTML='<section class="tshop" id="shop-featured"><div class="tshop-head"><span class="tshop-sig">&#9733; FEATURED</span><h2>Featured picks</h2><span class="tshop-meta">HAND-PICKED FROM ACROSS THE SHOPS</span></div><div class="tshop-grid">'+feat.map(card).join("")+'</div><p class="tshop-disc">As an Amazon Associate, @tamerton earns from qualifying purchases.</p></section>';
+  var chips=document.getElementById("chips");
+  chips.innerHTML='<button type="button" data-k="all" class="on">All<span class="n">'+nItems+'</span></button>'+all.map(function(k){return '<button type="button" data-k="'+k+'">'+S[k].name+'<span class="n">'+S[k].items.length+'</span></button>';}).join("");
+  function show(k,scroll){
+    var pick=function(list){return list.filter(function(x){return k==="all"||x===k;});};
+    TamShop.mountMany("clubs",pick(clubs),{hub:true}); TamShop.mountMany("leagues",pick(lg),{hub:true});
+    [].forEach.call(chips.children,function(b){b.classList.toggle("on",b.getAttribute("data-k")===k);});
+    if(scroll) chips.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  chips.addEventListener("click",function(e){ var b=e.target.closest("button[data-k]"); if(!b) return; var k=b.getAttribute("data-k"); show(k,false); history.replaceState(null,"",k==="all"?location.pathname:"#shop-"+k); });
+  var h=(location.hash.match(/^#shop-(.+)$/)||[])[1];
+  show(h && S[h] ? h : "all", !!(h && S[h]));
 });
 </script>
 </body>

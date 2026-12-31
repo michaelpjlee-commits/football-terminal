@@ -21,7 +21,8 @@ tr.m{cursor:pointer}tr.m:hover{background:rgba(0,255,156,.07)}tr.on{background:r
 a.btn{display:inline-block;margin-top:10px;border:1px solid var(--green);color:var(--green);padding:8px 14px;border-radius:6px;font:12px var(--mono);text-decoration:none;letter-spacing:.1em}a.btn:hover{background:rgba(0,255,156,.15)}
 .note{font:12px var(--mono);color:var(--dim);margin-top:8px}.sc{color:#fff;text-align:center}
 @media(max-width:600px){.tm{font-size:15px}.dg{font-size:44px}}
-</style></head><body>
+</style><link rel="stylesheet" href="/assets/shop/shop.css">
+</head><body>
 <header><b>Football Terminal · Match reports</b><span>Premier League 2026-27 · by @tamerton</span><a href="/">&#9664; Terminal</a></header>
 <main>
 <section class="p"><h2>&gt; Pick a match</h2><div class="pick"><select id="gw"></select><select id="tm"></select><select id="mt"></select></div></section>
@@ -52,4 +53,5 @@ $("tm").onchange=e=>{tmSel=e.target.value;const L=list();if(L.length&&!L.include
 $("mt").onchange=e=>{cur=list()[+e.target.value];draw()};
 $("tb").onclick=e=>{if(e.target.closest("a"))return;const r=e.target.closest("tr.m");if(r){cur=list()[+r.dataset.i];draw();window.scrollTo({top:0,behavior:"smooth"})}};
 draw();
-</script></body></html>
+</script><script src="/assets/shop/shop.js"></script>
+</body></html>

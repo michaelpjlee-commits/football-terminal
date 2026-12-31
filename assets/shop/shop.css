@@ -24,3 +24,31 @@
 .tshop-disc{margin:10px 0 0;font-size:11px;color:var(--dim,#6b8290);font-family:var(--mono,monospace)}
 @keyframes tshopIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (max-width:560px){.tshop-grid{grid-template-columns:repeat(2,1fr)}.tshop-meta{margin-left:0}}
+
+/* Standout SHOP button · by @tamerton */
+a.tshop-nav{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;box-sizing:border-box;
+  font-family:var(--mono,"JetBrains Mono","Fira Code",Consolas,"Liberation Mono",monospace);font-size:11.5px;font-weight:700;letter-spacing:.18em;line-height:1;
+  text-transform:uppercase;text-decoration:none!important;white-space:nowrap;cursor:pointer;
+  color:#1b1200!important;background:linear-gradient(180deg,#ffd766,#ffb21f);border:1px solid #ffe6a3!important;border-radius:4px;
+  padding:6px 11px!important;margin:0 2px;box-shadow:0 0 10px rgba(255,190,50,.55),inset 0 0 6px rgba(255,255,255,.28);
+  animation:tshopGlow 2.6s ease-in-out infinite;transition:transform .15s,filter .15s}
+a.tshop-nav:hover,a.tshop-nav:focus-visible{filter:brightness(1.08);transform:translateY(-1px);background:linear-gradient(180deg,#ffe08a,#ffbf3a);color:#1b1200!important}
+a.tshop-nav svg{display:block;flex:none}
+a.tshop-nav[aria-current="page"]{outline:1px solid #fff3cf;outline-offset:2px}
+a.tshop-nav-float{position:fixed;right:14px;bottom:14px;z-index:50}
+header .status a.tshop-nav,header .links a.tshop-nav,nav a.tshop-nav{align-self:center}
+@keyframes tshopGlow{0%,100%{box-shadow:0 0 8px rgba(255,190,50,.45),inset 0 0 6px rgba(255,255,255,.25)}
+  50%{box-shadow:0 0 18px rgba(255,196,60,.9),0 0 4px rgba(255,220,130,.8),inset 0 0 8px rgba(255,255,255,.35)}}
+@media (prefers-reduced-motion:reduce){a.tshop-nav{animation:none}}
+@media (max-width:560px){a.tshop-nav{font-size:10.5px;padding:5px 9px!important;letter-spacing:.14em}}
+
+/* Compact shop strip at the end of articles and match reports */
+.tshop-strip{margin:28px 0 18px;color:#d7e3ea;font-family:"Inter","Segoe UI",Roboto,Arial,sans-serif;text-align:left}
+.tshop-strip .tshop-head h2{color:#d7e3ea;font-size:14px;border:0;padding:0;background:none}
+.tshop-strip a.tshop-visit{display:inline-block;color:#1b1200!important;background:linear-gradient(180deg,#ffd766,#ffb21f);border:1px solid #ffe6a3;
+  border-radius:4px;padding:4px 9px;font-weight:700;letter-spacing:.14em;text-decoration:none!important;box-shadow:0 0 10px rgba(255,190,50,.5)}
+.tshop-strip-grid{grid-template-columns:repeat(4,1fr)}
+.tshop-strip .tshop-card{color:#d7e3ea!important;text-decoration:none!important;border-bottom:1px solid var(--line,#1a2a33)}
+.tshop-strip .tshop-title{color:#d7e3ea;font-size:12.5px}
+.tshop-strip .tshop-disc{color:#6b8290}
+@media (max-width:760px){.tshop-strip-grid{grid-template-columns:repeat(2,1fr)}}

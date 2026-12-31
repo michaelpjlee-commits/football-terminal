@@ -49,4 +49,101 @@
     mount("shop-overview","premier-league",null,{title:"Premier League shelf"});
     mountMany("shop-leagues",["premier-league","scotland"]);
   }
+
+  /* Site-wide shop links · by @tamerton.
+     Every page that loads this file gets the standout SHOP button in its header/top bar.
+     Article, match-report and head-to-head pages also get a compact shop strip at the end of the content. */
+  var BAG='<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M6 8h12l1 12H5L6 8z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+  function navBtn(){
+    var a=document.createElement("a");
+    a.className="tshop-nav"; a.href="/shop.html"; a.setAttribute("aria-label","Shop");
+    a.innerHTML=BAG+'<span>SHOP</span>';
+    if(/^\/shop(\.html)?$/.test(location.pathname)) a.setAttribute("aria-current","page");
+    return a;
+  }
+  function addNav(){
+    if(document.querySelector(".tshop-nav")) return;
+    var links=[].slice.call(document.querySelectorAll('a[href="/shop.html"],a[href="shop.html"],a[href="/shop"]'));
+    var plain=links.filter(function(a){return !a.closest(".tshop") && !a.closest(".tshop-strip") && !a.closest("footer");})[0];
+    if(plain){ plain.parentNode.replaceChild(navBtn(),plain); return; }
+    var btn=navBtn(), host=null;
+    var hdr=document.querySelector("body > header");
+    if(hdr){
+      host=hdr.querySelector(".status")||hdr.querySelector("nav.links")||hdr;
+      if(host===hdr){ btn.style.marginLeft="auto"; }
+      host.appendChild(btn); return;
+    }
+    var top=document.querySelector(".top");
+    if(top){ top.appendChild(document.createTextNode(" \u00a0/\u00a0 ")); top.appendChild(btn); return; }
+    var p=document.body.firstElementChild;
+    if(p && p.tagName==="P" && p.querySelector("a")){ p.appendChild(document.createTextNode(" / ")); p.appendChild(btn); return; }
+    btn.classList.add("tshop-nav-float"); document.body.appendChild(btn);
+  }
+
+  /* Which shelf suits this page? */
+  var SCOT=["celtic","rangers","hearts","hibernian","hibs","aberdeen","dundee","falkirk","motherwell","kilmarnock","st-mirren","st mirren","livingston"];
+  function slugTeams(){
+    var f=location.pathname.split("/").pop().replace(/\.html$/,"").replace(/^\d{4}-\d{2}-\d{2}-/,"");
+    var i=f.indexOf("-v-"); if(i<0) return [];
+    return [f.slice(0,i),f.slice(i+3)];
+  }
+  function isScottish(teams){
+    var lab=(document.querySelector("header small")||{}).textContent||"";
+    var k=(document.querySelector(".kicker")||{}).textContent||"";
+    if(/scott|spfl/i.test(lab+" "+k)) return true;
+    return teams.some(function(t){return SCOT.indexOf(t)>=0;});
+  }
+  function pickShelves(){
+    var path=location.pathname, teams=slugTeams(), keys=[], S=(DATA&&DATA.shops)||{};
+    if(/^\/(reports|h2h)\//.test(path)){
+      teams.forEach(function(t){ var f=find(t.replace(/-/g," "))||find(t); if(f && S[f[0]].scope!=="league" && keys.indexOf(f[0])<0) keys.push(f[0]); });
+      if(keys.length>=1) return [keys[0]];
+      return [isScottish(teams)?"scotland":"premier-league"];
+    }
+    /* articles: use the kicker and headline only, so a league-wide piece stays on the league shelf */
+    var head=""; ["h1",".kicker"].forEach(function(q){ var e=document.querySelector(q); if(e) head+=" "+e.textContent; });
+    head=" "+head.toLowerCase().replace(/[^a-z0-9]+/g," ")+" ";
+    var hit=[];
+    for(var k in S){ if(S[k].scope==="league") continue;
+      var names=[k.replace(/-/g," "),S[k].name].concat(S[k].aliases||[]);
+      if(names.some(function(n){ n=String(n).toLowerCase().replace(/[^a-z0-9]+/g," ").trim(); return n.length>2 && head.indexOf(" "+n+" ")>=0; }) && hit.indexOf(k)<0) hit.push(k);
+    }
+    if(/\bman utd\b|\bmanchester united\b/.test(head) && S["man-united"] && hit.indexOf("man-united")<0) hit.push("man-united");
+    if(hit.length>=1 && hit.length<=2 && !/school reports|all 20|every club/.test(head)) return [hit[0]];
+    return [/scott|spfl/.test(head)?"scotland":"premier-league"];
+  }
+  function miniCard(it,i){
+    var t=it.type||"book";
+    return '<a class="tshop-card tshop-mini t-'+esc(t)+'" href="'+link(it.asin)+'" target="_blank" rel="sponsored nofollow noopener" style="--i:'+i+'">'+
+      '<span class="tshop-cover"><img src="'+esc(it.img)+'" alt="'+esc(it.title)+' cover" loading="lazy" width="120" height="180"></span>'+
+      '<span class="tshop-tag">'+esc(TYPE[t]||t.toUpperCase())+'</span>'+
+      '<span class="tshop-title">'+esc(it.title)+'</span></a>';
+  }
+  function addStrip(){
+    var path=location.pathname;
+    if(!/^\/(articles|reports|h2h)\//.test(path) || /\/articles\/(index\.html)?$/.test(path)) return;
+    if(document.querySelector(".tshop-strip")) return;
+    load().then(function(){
+      if(!DATA) return;
+      var keys=pickShelves().filter(function(k){return find(k);});
+      if(!keys.length) keys=[find("premier-league")?"premier-league":Object.keys(DATA.shops)[0]];
+      var f=find(keys[0]); if(!f) return; var c=f[1], items=(c.items||[]).slice(0,4);
+      if(!items.length) return;
+      var league=c.scope==="league";
+      var title=league?(c.name+" shelf"):(c.name+" shop");
+      var sec=document.createElement("section");
+      sec.className="tshop tshop-strip"; sec.setAttribute("data-shop",f[0]);
+      sec.innerHTML='<div class="tshop-head"><span class="tshop-sig">&#9635; SHOP</span><h2>'+esc(title)+'</h2>'+
+        '<span class="tshop-meta"><a class="tshop-visit" href="/shop.html#shop-'+esc(f[0])+'">VISIT THE SHOP &#9656;</a></span></div>'+
+        '<div class="tshop-grid tshop-strip-grid">'+items.map(miniCard).join("")+'</div>'+
+        '<p class="tshop-disc">As an Amazon Associate, @tamerton earns from qualifying purchases.</p>';
+      var mfoot=document.querySelector(".mfoot");
+      if(mfoot){ mfoot.parentNode.insertBefore(sec,mfoot); return; }
+      var art=document.querySelector("article");
+      if(art){ var ft=art.querySelector("footer"); if(ft) art.insertBefore(sec,ft); else art.appendChild(sec); return; }
+      var main=document.querySelector("main"); (main||document.body).appendChild(sec);
+    });
+  }
+  function boot(){ try{ addNav(); }catch(e){} try{ addStrip(); }catch(e){} }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",boot); else boot();
 })();
