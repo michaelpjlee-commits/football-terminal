@@ -1,0 +1,285 @@
+{
+ "tag": "tamertonshop-21",
+ "updated": "2026-12-31",
+ "shops": {
+  "liverpool": {
+   "name": "Liverpool",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Liverpool",
+    "lfc"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Liverpool FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1807201759",
+     "img": "/img/shop/liverpool/liverpool-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Liverpool Annual 2027",
+     "by": "Liverpool FC",
+     "asin": "1918408106",
+     "img": "/img/shop/liverpool/liverpool-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Klopp: Bring the Noise",
+     "by": "Raphael Honigstein",
+     "asin": "178729062X",
+     "img": "/img/shop/liverpool/klopp-bring-the-noise.jpg",
+     "hook": "The inside story of Jürgen Klopp, from Mainz and Dortmund to Anfield."
+    },
+    {
+     "type": "book",
+     "title": "My Story",
+     "by": "Steven Gerrard",
+     "asin": "1405924411",
+     "img": "/img/shop/liverpool/my-story.jpg",
+     "hook": "Gerrard's own account of his Liverpool career, Istanbul included."
+    },
+    {
+     "type": "book",
+     "title": "Carra: My Autobiography",
+     "by": "Jamie Carragher",
+     "asin": "0552157422",
+     "img": "/img/shop/liverpool/carra-my-autobiography.jpg",
+     "hook": "Bootle-born Carragher on a career spent in the Liverpool defence."
+    },
+    {
+     "type": "book",
+     "title": "My Liverpool Home",
+     "by": "Kenny Dalglish",
+     "asin": "1444704206",
+     "img": "/img/shop/liverpool/my-liverpool-home.jpg",
+     "hook": "King Kenny on his life at Anfield as player and manager."
+    },
+    {
+     "type": "book",
+     "title": "Bob Paisley: Manager of the Millennium",
+     "by": "John Keith",
+     "asin": "186105436X",
+     "img": "/img/shop/liverpool/bob-paisley.jpg",
+     "hook": "Biography of the quiet man behind three European Cups."
+    }
+   ]
+  },
+  "celtic": {
+   "name": "Celtic",
+   "scope": "club",
+   "league": "Scottish Premiership",
+   "aliases": [
+    "Celtic",
+    "celtic"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Celtic FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1917538731",
+     "img": "/img/shop/celtic/celtic-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Celtic Annual 2027",
+     "by": "Celtic FC",
+     "asin": "1918408017",
+     "img": "/img/shop/celtic/celtic-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Hail Cesar",
+     "by": "Billy McNeill",
+     "asin": "075531316X",
+     "img": "/img/shop/celtic/hail-cesar.jpg",
+     "hook": "Autobiography of the captain who lifted the European Cup in Lisbon."
+    },
+    {
+     "type": "book",
+     "title": "A Year and a Day: How the Lisbon Lions Conquered Europe",
+     "by": "Graham McColl",
+     "asin": "1471157105",
+     "img": "/img/shop/celtic/a-year-and-a-day-how-the-lisbon-lions-conquered-eu.jpg",
+     "hook": "The story of Celtic's 1967 European Cup winners."
+    },
+    {
+     "type": "book",
+     "title": "On Days Like These",
+     "by": "Martin O'Neill",
+     "asin": "1035008483",
+     "img": "/img/shop/celtic/on-days-like-these.jpg",
+     "hook": "The former Celtic manager's own story."
+    },
+    {
+     "type": "book",
+     "title": "Jock Stein: The Definitive Biography",
+     "by": "Archie Macpherson",
+     "asin": "1905156375",
+     "img": "/img/shop/celtic/jock-stein-the-definitive-biography.jpg",
+     "hook": "The life of the manager who built the Lisbon Lions."
+    }
+   ]
+  },
+  "bury": {
+   "name": "Bury FC",
+   "scope": "club",
+   "league": "Non-league",
+   "aliases": [
+    "Bury",
+    "Bury FC"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "All Shook Up: Bury FC's Amazing Cup Story",
+     "by": "Mark Metcalf & Gordon Taylor",
+     "asin": "1915616212",
+     "img": "/img/shop/bury/all-shook-up-bury-fc-s-amazing-cup-story.jpg",
+     "hook": "The Shakers' FA Cup wins of 1900 and 1903, told in full."
+    },
+    {
+     "type": "book",
+     "title": "Bury Football Club (Archive Photographs)",
+     "by": "Peter Cullen",
+     "asin": "0752415263",
+     "img": "/img/shop/bury/bury-football-club-archive-photographs.jpg",
+     "hook": "Historic photographs from Gigg Lane's past."
+    },
+    {
+     "type": "book",
+     "title": "The Official Bury Football Club Quiz Book",
+     "by": "Chris Cowlin",
+     "asin": "1906358389",
+     "img": "/img/shop/bury/the-official-bury-football-club-quiz-book.jpg",
+     "hook": "Test your Shakers knowledge, with a foreword from club favourites."
+    },
+    {
+     "type": "book",
+     "title": "Colin Bell: Reluctant Hero",
+     "by": "Colin Bell & Ian Cheeseman",
+     "asin": "1845960874",
+     "img": "/img/shop/bury/colin-bell-reluctant-hero.jpg",
+     "hook": "Autobiography of the England great who started out at Bury."
+    }
+   ]
+  },
+  "premier-league": {
+   "name": "Premier League",
+   "scope": "league",
+   "aliases": [
+    "Premier League",
+    "pl",
+    "epl"
+   ],
+   "items": [
+    {
+     "type": "gift",
+     "title": "Ultimate Guide to the Premier League 2027",
+     "by": "Rob Mason",
+     "asin": "1918410003",
+     "img": "/img/shop/premier-league/ultimate-guide-to-the-premier-league-2027.jpg",
+     "hook": "Official guide-style annual to this season's Premier League."
+    },
+    {
+     "type": "gift",
+     "title": "Match Annual 2027",
+     "by": "MATCH",
+     "asin": "103504112X",
+     "img": "/img/shop/premier-league/match-annual-2027.jpg",
+     "hook": "The long-running football annual from the MATCH magazine team."
+    },
+    {
+     "type": "book",
+     "title": "The Club",
+     "by": "Joshua Robinson & Jonathan Clegg",
+     "asin": "1473699517",
+     "img": "/img/shop/premier-league/the-club.jpg",
+     "hook": "How the Premier League became the richest, most disruptive business in sport."
+    },
+    {
+     "type": "book",
+     "title": "The Mixer",
+     "by": "Michael Cox",
+     "asin": "0008215545",
+     "img": "/img/shop/premier-league/the-mixer.jpg",
+     "hook": "The story of Premier League tactics, from route one to false nines."
+    },
+    {
+     "type": "book",
+     "title": "Inverting the Pyramid",
+     "by": "Jonathan Wilson",
+     "asin": "1409145867",
+     "img": "/img/shop/premier-league/inverting-the-pyramid.jpg",
+     "hook": "The classic history of football tactics."
+    },
+    {
+     "type": "book",
+     "title": "Fever Pitch",
+     "by": "Nick Hornby",
+     "asin": "0241969891",
+     "img": "/img/shop/premier-league/fever-pitch.jpg",
+     "hook": "The much-loved memoir of life as a football fan."
+    },
+    {
+     "type": "book",
+     "title": "The Numbers Game",
+     "by": "Chris Anderson & David Sally",
+     "asin": "0241963621",
+     "img": "/img/shop/premier-league/the-numbers-game.jpg",
+     "hook": "Why everything you know about football might be wrong."
+    }
+   ]
+  },
+  "scotland": {
+   "name": "Scottish football",
+   "scope": "league",
+   "aliases": [
+    "Scotland",
+    "Scottish Premiership",
+    "spfl"
+   ],
+   "items": [
+    {
+     "type": "book",
+     "title": "Jock Stein: The Definitive Biography",
+     "by": "Archie Macpherson",
+     "asin": "1905156375",
+     "img": "/img/shop/celtic/jock-stein-the-definitive-biography.jpg",
+     "hook": "Celtic and Scotland's great manager, by the voice of Scottish football."
+    },
+    {
+     "type": "book",
+     "title": "Kenny Dalglish: My Autobiography",
+     "by": "Kenny Dalglish",
+     "asin": "0340660120",
+     "img": "/img/shop/scotland/kenny-dalglish-my-autobiography.jpg",
+     "hook": "From Glasgow to Celtic, Liverpool and 102 Scotland caps."
+    },
+    {
+     "type": "book",
+     "title": "First Elevens: The Birth of International Football",
+     "by": "Andy Mitchell",
+     "asin": "1475206844",
+     "img": "/img/shop/scotland/first-elevens-the-birth-of-international-football.jpg",
+     "hook": "How Scotland and England started international football."
+    },
+    {
+     "type": "book",
+     "title": "Hampden Babylon",
+     "by": "Stuart Cosgrove",
+     "asin": "1841953334",
+     "img": "/img/shop/scotland/hampden-babylon.jpg",
+     "hook": "Sex and scandal in Scottish football: a cult classic."
+    }
+   ]
+  }
+ }
+}

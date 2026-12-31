@@ -424,12 +424,13 @@ table.lxt td{text-align:center;padding:4px;border-bottom:1px solid rgba(29,233,1
 .tfmgr{font-family:var(--mono);font-size:11px;color:var(--dim);grid-column:1/3}
 .tfmgr .pp{color:var(--gold)}
 </style>
+<link rel="stylesheet" href="/assets/shop/shop.css">
 </head>
 <body>
 <header>
   <div class="brand">
     <div class="logo">FT</div>
-    <div><h1>Football Terminal</h1><small id="clock">--</small><small class="credit">by <a href="https://x.com/tamerton" target="_blank" rel="noopener">@tamerton</a></small><small class="credit"><a href="/articles/" style="color:var(--green);text-decoration:none">Articles</a></small></div>
+    <div><h1>Football Terminal</h1><small id="clock">--</small><small class="credit">by <a href="https://x.com/tamerton" target="_blank" rel="noopener">@tamerton</a></small><small class="credit"><a href="/articles/" style="color:var(--green);text-decoration:none">Articles</a> · <a href="/shop.html" style="color:var(--green);text-decoration:none">Shop</a></small></div>
   </div>
   <div class="status">
     <span><span id="dot" class="dot load"></span><span id="stat">CONNECTING…</span></span>
@@ -488,12 +489,13 @@ table.lxt td{text-align:center;padding:4px;border-bottom:1px solid rgba(29,233,1
     <div class="card p6"><div class="ph"><h2>Golden glove · goalkeeper clean sheets</h2><span class="meta">saves &amp; goals conceded</span></div><div class="scroll" style="max-height:340px"><table id="t-gk"></table></div></div>
     <div class="card p6"><div class="ph"><h2>How matches end</h2><span class="meta" id="m-hda"></span></div><div class="chartbox tall"><canvas id="c-hda"></canvas></div></div>
   </section>
+  <div class="tshop-slot" id="shop-overview"></div>
   </div>
-  <div id="view-leagues"><div class="lif-head"><h2>Leagues in focus</h2><span class="legend" id="lif-meta"></span></div><div class="lif-grid" id="lif-grid"><div class="card"><div class="legend">Loading leagues…</div></div></div></div>
-  <div id="view-spfl"><div id="spflpage"><div class="fm"><div class="fm-pb muted" style="padding:20px">Loading Scottish Premiership squads…</div></div></div></div>
+  <div id="view-leagues"><div class="lif-head"><h2>Leagues in focus</h2><span class="legend" id="lif-meta"></span></div><div class="lif-grid" id="lif-grid"><div class="card"><div class="legend">Loading leagues…</div></div></div><div class="tshop-slot" id="shop-leagues"></div></div>
+  <div id="view-spfl"><div id="spflpage"><div class="fm"><div class="fm-pb muted" style="padding:20px">Loading Scottish Premiership squads…</div></div></div><div class="tshop-slot" id="shop-spfl"></div></div>
   <div id="view-managers"><div id="mgrpage"><div class="card"><div class="legend">Loading Liverpool managers…</div></div></div></div>
-  <div id="view-sentiment"><div id="stpage"><div class="card"><div class="legend">Loading sentiment…</div></div></div></div>
-  <div id="view-squads"><div id="squadpage"><div class="fm"><div class="fm-pb muted" style="padding:20px">Loading squads…</div></div></div></div>
+  <div id="view-sentiment"><div id="stpage"><div class="card"><div class="legend">Loading sentiment…</div></div></div><div class="tshop-slot" id="shop-sentiment"></div></div>
+  <div id="view-squads"><div id="squadpage"><div class="fm"><div class="fm-pb muted" style="padding:20px">Loading squads…</div></div></div><div class="tshop-slot" id="shop-squads"></div></div>
 </main>
 <footer id="foot">Sources: club records and public match data · Football Terminal by @tamerton</footer>
 
@@ -2639,5 +2641,6 @@ setView(/^#sentiment/.test(location.hash) ? "sentiment" : /^#managers/.test(loca
 loadAll();
 </script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba7d49fb0a7240ee9898abee80aab734"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/assets/shop/shop.js"></script>
 </body>
 </html>
