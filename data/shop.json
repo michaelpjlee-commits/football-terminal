@@ -280,6 +280,576 @@
      "hook": "Sex and scandal in Scottish football: a cult classic."
     }
    ]
+  },
+  "arsenal": {
+   "name": "Arsenal",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Arsenal",
+    "arsenal"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Arsenal FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1807201589",
+     "img": "/img/shop/arsenal/arsenal-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Arsenal Annual 2027",
+     "by": "Arsenal FC",
+     "asin": "1917538979",
+     "img": "/img/shop/arsenal/arsenal-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "My Life in Red and White",
+     "by": "Arsène Wenger",
+     "asin": "147461826X",
+     "img": "/img/shop/arsenal/my-life-in-red-and-white.jpg",
+     "hook": "Arsène Wenger's autobiography, covering 22 years in the Arsenal dugout."
+    },
+    {
+     "type": "book",
+     "title": "On The Edge",
+     "by": "Martin Keown",
+     "asin": "024170782X",
+     "img": "/img/shop/arsenal/on-the-edge.jpg",
+     "hook": "The official autobiography of the Arsenal and England defender."
+    },
+    {
+     "type": "book",
+     "title": "Invincible: Inside Arsenal's Unbeaten 2003-2004 Season",
+     "by": "Amy Lawrence",
+     "asin": "0241970490",
+     "img": "/img/shop/arsenal/invincible-inside-arsenals-unbeaten-2003-2004-season.jpg",
+     "hook": "How Arsenal went a whole league season unbeaten."
+    },
+    {
+     "type": "book",
+     "title": "Addicted",
+     "by": "Tony Adams & Ian Ridley",
+     "asin": "0008268746",
+     "img": "/img/shop/arsenal/addicted.jpg",
+     "hook": "Tony Adams on captaincy, addiction and recovery at Arsenal."
+    },
+    {
+     "type": "book",
+     "title": "A Life in Football: My Autobiography",
+     "by": "Ian Wright",
+     "asin": "1472123603",
+     "img": "/img/shop/arsenal/a-life-in-football-my-autobiography.jpg",
+     "hook": "Wrighty's own story, from Crystal Palace to Highbury."
+    }
+   ]
+  },
+  "man-city": {
+   "name": "Man City",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Man City",
+    "Manchester City",
+    "manchester city",
+    "city"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Manchester City FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1917538790",
+     "img": "/img/shop/man-city/manchester-city-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Manchester City Annual 2027",
+     "by": "Manchester City FC",
+     "asin": "1918408114",
+     "img": "/img/shop/man-city/manchester-city-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Pep Guardiola: A Decade of Unprecedented Success",
+     "by": "Manchester City FC",
+     "asin": "1916811817",
+     "img": "/img/shop/man-city/pep-guardiola-a-decade-of-unprecedented-success.jpg",
+     "hook": "The official book on Guardiola's ten years at City."
+    },
+    {
+     "type": "book",
+     "title": "The Pep Revolution",
+     "by": "Martí Perarnau",
+     "asin": "1529937329",
+     "img": "/img/shop/man-city/the-pep-revolution.jpg",
+     "hook": "The authorised inside story of Guardiola's Manchester City."
+    },
+    {
+     "type": "book",
+     "title": "We Were Really There: The Rebirth of Manchester City",
+     "by": "David Bernstein & Tim Rich",
+     "asin": "1801506906",
+     "img": "/img/shop/man-city/we-were-really-there-the-rebirth-of-manchester-city.jpg",
+     "hook": "How City climbed from the third tier to the top."
+    },
+    {
+     "type": "book",
+     "title": "Colin Bell: Reluctant Hero",
+     "by": "Colin Bell & Ian Cheeseman",
+     "asin": "1845960874",
+     "img": "/img/shop/man-city/colin-bell-reluctant-hero.jpg",
+     "hook": "Autobiography of the City and England great who started out at Bury."
+    }
+   ]
+  },
+  "man-utd": {
+   "name": "Man Utd",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Man Utd",
+    "Manchester United",
+    "manchester united",
+    "Man United",
+    "united"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Manchester United FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1807201805",
+     "img": "/img/shop/man-utd/manchester-united-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Manchester United Annual 2027",
+     "by": "Manchester United FC",
+     "asin": "1918408122",
+     "img": "/img/shop/man-utd/manchester-united-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "My Autobiography",
+     "by": "Alex Ferguson",
+     "asin": "034091940X",
+     "img": "/img/shop/man-utd/my-autobiography.jpg",
+     "hook": "Sir Alex Ferguson's own account of his years in charge at Old Trafford."
+    },
+    {
+     "type": "book",
+     "title": "My Manchester United Years",
+     "by": "Bobby Charlton",
+     "asin": "0755316207",
+     "img": "/img/shop/man-utd/my-manchester-united-years.jpg",
+     "hook": "Sir Bobby Charlton on a career spent at Manchester United."
+    },
+    {
+     "type": "book",
+     "title": "Keane: The Autobiography",
+     "by": "Roy Keane",
+     "asin": "0718193997",
+     "img": "/img/shop/man-utd/keane-the-autobiography.jpg",
+     "hook": "Roy Keane on captaincy, the Treble and life at United."
+    },
+    {
+     "type": "book",
+     "title": "One: My Autobiography",
+     "by": "Peter Schmeichel",
+     "asin": "1529354129",
+     "img": "/img/shop/man-utd/one-my-autobiography.jpg",
+     "hook": "The Great Dane on his career, including the years at United."
+    },
+    {
+     "type": "book",
+     "title": "Manchester United: The Biography",
+     "by": "Jim White",
+     "asin": "0751539112",
+     "img": "/img/shop/man-utd/manchester-united-the-biography.jpg",
+     "hook": "The complete story of Manchester United."
+    }
+   ]
+  },
+  "chelsea": {
+   "name": "Chelsea",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Chelsea",
+    "chelsea"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Chelsea FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "180720166X",
+     "img": "/img/shop/chelsea/chelsea-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Chelsea Annual 2027",
+     "by": "Chelsea FC",
+     "asin": "1918408025",
+     "img": "/img/shop/chelsea/chelsea-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Commitment: My Autobiography",
+     "by": "Didier Drogba",
+     "asin": "1473620686",
+     "img": "/img/shop/chelsea/commitment-my-autobiography.jpg",
+     "hook": "Drogba's own story, from Marseille to Stamford Bridge."
+    },
+    {
+     "type": "book",
+     "title": "Chelsea FC: The Official History",
+     "by": "Rick Glanvill",
+     "asin": "1913412776",
+     "img": "/img/shop/chelsea/chelsea-fc-the-official-history.jpg",
+     "hook": "The official history of Chelsea, updated to 2025."
+    },
+    {
+     "type": "book",
+     "title": "John Terry: Captain, Leader, Champion",
+     "by": "Ollie Derbyshire",
+     "asin": "1786060000",
+     "img": "/img/shop/chelsea/john-terry-captain-leader-champion.jpg",
+     "hook": "The story of Chelsea's long-serving captain."
+    }
+   ]
+  },
+  "spurs": {
+   "name": "Spurs",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Spurs",
+    "Tottenham",
+    "Tottenham Hotspur",
+    "tottenham hotspur",
+    "spurs"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Tottenham Hotspur FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1807201910",
+     "img": "/img/shop/spurs/tottenham-hotspur-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Tottenham Hotspur Annual 2027",
+     "by": "Tottenham Hotspur FC",
+     "asin": "1918408165",
+     "img": "/img/shop/spurs/tottenham-hotspur-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Playmaker: My Life and the Love of Football",
+     "by": "Glenn Hoddle",
+     "asin": "0008495378",
+     "img": "/img/shop/spurs/playmaker-my-life-and-the-love-of-football.jpg",
+     "hook": "Hoddle on his playing days at Spurs and beyond."
+    },
+    {
+     "type": "book",
+     "title": "The Biography of Tottenham Hotspur",
+     "by": "Julie Welch",
+     "asin": "1913412822",
+     "img": "/img/shop/spurs/the-biography-of-tottenham-hotspur.jpg",
+     "hook": "The story of Spurs, updated to include the 2025 Europa League win."
+    },
+    {
+     "type": "book",
+     "title": "Greavsie: The Autobiography",
+     "by": "Jimmy Greaves",
+     "asin": "0751534455",
+     "img": "/img/shop/spurs/greavsie-the-autobiography.jpg",
+     "hook": "The great goalscorer on his career, including his years at Spurs."
+    }
+   ]
+  },
+  "newcastle": {
+   "name": "Newcastle",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Newcastle",
+    "Newcastle United",
+    "newcastle united",
+    "newcastle"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Newcastle United FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "180720183X",
+     "img": "/img/shop/newcastle/newcastle-united-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Newcastle United Annual 2027",
+     "by": "Newcastle United FC",
+     "asin": "1918408130",
+     "img": "/img/shop/newcastle/newcastle-united-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Once Upon a Toon: 18 Years Inside Newcastle United",
+     "by": "Paul Ferris",
+     "asin": "1399420100",
+     "img": "/img/shop/newcastle/once-upon-a-toon-18-years-inside-newcastle-united.jpg",
+     "hook": "The club doctor on 18 years inside Newcastle, with a foreword by Alan Shearer."
+    },
+    {
+     "type": "book",
+     "title": "My Life in Football",
+     "by": "Kevin Keegan",
+     "asin": "1509877231",
+     "img": "/img/shop/newcastle/my-life-in-football.jpg",
+     "hook": "Keegan's autobiography, including his time managing the Entertainers."
+    },
+    {
+     "type": "book",
+     "title": "Howay the Lads!: A People's History of Newcastle United",
+     "by": "Dan Jackson",
+     "asin": "0349146764",
+     "img": "/img/shop/newcastle/howay-the-lads-a-peoples-history-of-newcastle-united.jpg",
+     "hook": "A people's history of Newcastle United."
+    },
+    {
+     "type": "book",
+     "title": "Owning It",
+     "by": "Andy Carroll",
+     "asin": "1037415809",
+     "img": "/img/shop/newcastle/owning-it.jpg",
+     "hook": "A personal memoir from the former Newcastle and West Ham striker."
+    }
+   ]
+  },
+  "aston-villa": {
+   "name": "Aston Villa",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Aston Villa",
+    "Villa",
+    "villa"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Aston Villa FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1917538693",
+     "img": "/img/shop/aston-villa/aston-villa-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Aston Villa Annual 2027",
+     "by": "Aston Villa FC",
+     "asin": "1917538987",
+     "img": "/img/shop/aston-villa/aston-villa-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Rise of the Villans",
+     "by": "Guillem Balague",
+     "asin": "1399625063",
+     "img": "/img/shop/aston-villa/rise-of-the-villans.jpg",
+     "hook": "Inside Unai Emery's Aston Villa revolution, updated for the Europa League triumph."
+    },
+    {
+     "type": "book",
+     "title": "Waking the Giant",
+     "by": "Gregg Evans & Matt Maher",
+     "asin": "0008741042",
+     "img": "/img/shop/aston-villa/waking-the-giant.jpg",
+     "hook": "The inside story of Emery's Europa League winning Villa."
+    },
+    {
+     "type": "book",
+     "title": "Sunshine After the Rain",
+     "by": "Rob Carless",
+     "asin": "1836802315",
+     "img": "/img/shop/aston-villa/sunshine-after-the-rain.jpg",
+     "hook": "Villa's rise from the Championship to the Champions League."
+    }
+   ]
+  },
+  "everton": {
+   "name": "Everton",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Everton",
+    "everton"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Everton FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1807201708",
+     "img": "/img/shop/everton/everton-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "gift",
+     "title": "Everton Annual 2027",
+     "by": "Everton FC",
+     "asin": "1918408068",
+     "img": "/img/shop/everton/everton-annual-2027.jpg",
+     "hook": "The club's official 64-page annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Big Dunc",
+     "by": "Duncan Ferguson",
+     "asin": "1804951846",
+     "img": "/img/shop/everton/big-dunc.jpg",
+     "hook": "The bestselling autobiography of the Everton legend."
+    },
+    {
+     "type": "book",
+     "title": "Here We Go: Everton in the 1980s",
+     "by": "Simon Hart",
+     "asin": "1909245836",
+     "img": "/img/shop/everton/here-we-go-everton-in-the-1980s.jpg",
+     "hook": "Everton's great 1980s side, told by the players."
+    },
+    {
+     "type": "book",
+     "title": "Spirit of the Blues",
+     "by": "Christopher Beesley",
+     "asin": "1836801637",
+     "img": "/img/shop/everton/spirit-of-the-blues.jpg",
+     "hook": "Everton's most memorable matches and Goodison Park's greatest games."
+    }
+   ]
+  },
+  "brighton": {
+   "name": "Brighton",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Brighton",
+    "Brighton & Hove Albion",
+    "brighton"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "The Official Seagulls 2027 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1917962401",
+     "img": "/img/shop/brighton/the-official-seagulls-2027-wall-calendar.jpg",
+     "hook": "Official Brighton & Hove Albion wall calendar for 2027."
+    },
+    {
+     "type": "gift",
+     "title": "The Official Seagulls Annual 2027",
+     "by": "Brighton & Hove Albion FC",
+     "asin": "191796210X",
+     "img": "/img/shop/brighton/the-official-seagulls-annual-2027.jpg",
+     "hook": "The club's official annual: player profiles, quizzes and puzzles."
+    },
+    {
+     "type": "book",
+     "title": "Long Way Together",
+     "by": "Robert Townsend",
+     "asin": "1836804415",
+     "img": "/img/shop/brighton/long-way-together.jpg",
+     "hook": "Forty years, four home grounds and four divisions with Brighton."
+    },
+    {
+     "type": "book",
+     "title": "Bloody Southerners",
+     "by": "Spencer Vignes",
+     "asin": "1785904361",
+     "img": "/img/shop/brighton/bloody-southerners.jpg",
+     "hook": "Clough and Taylor's season in charge of Brighton."
+    },
+    {
+     "type": "book",
+     "title": "Brighton & Hove Albion On This Day",
+     "by": "Dan Tester",
+     "asin": "1399990527",
+     "img": "/img/shop/brighton/brighton-and-hove-albion-on-this-day.jpg",
+     "hook": "History, facts and figures from every day of the year."
+    }
+   ]
+  },
+  "brentford": {
+   "name": "Brentford",
+   "scope": "club",
+   "league": "Premier League",
+   "aliases": [
+    "Brentford",
+    "brentford"
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "title": "Brentford FC 2027 A3 Wall Calendar",
+     "by": "Official licence",
+     "asin": "1917538723",
+     "img": "/img/shop/brentford/brentford-fc-2027-a3-wall-calendar.jpg",
+     "hook": "Official A3 wall calendar for 2027 with first-team photography."
+    },
+    {
+     "type": "book",
+     "title": "Smart Money: The Fall and Rise of Brentford FC",
+     "by": "Alex Duff",
+     "asin": "1408719428",
+     "img": "/img/shop/brentford/smart-money-the-fall-and-rise-of-brentford-fc.jpg",
+     "hook": "How data and clever recruitment took Brentford to the Premier League."
+    },
+    {
+     "type": "book",
+     "title": "Buzzing: The Story of Brentford's First Premier League Season",
+     "by": "Nick Brown",
+     "asin": "1801501521",
+     "img": "/img/shop/brentford/buzzing-the-story-of-brentfords-first-premier-league.jpg",
+     "hook": "Brentford's first season in the Premier League."
+    },
+    {
+     "type": "book",
+     "title": "Just a Bus Stop in Hounslow",
+     "by": "Greville Waterman",
+     "asin": "1914066162",
+     "img": "/img/shop/brentford/just-a-bus-stop-in-hounslow.jpg",
+     "hook": "Brentford FC's 2021/22 season in the Premier League."
+    },
+    {
+     "type": "book",
+     "title": "The Complete History of Brentford FC",
+     "by": "Bruce J. Brown",
+     "asin": "B0HNJDW5PW",
+     "img": "/img/shop/brentford/the-complete-history-of-brentford-fc.jpg",
+     "hook": "The Bees' journey from humble beginnings to the Premier League."
+    }
+   ]
   }
  }
 }
