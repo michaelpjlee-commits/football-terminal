@@ -1,0 +1,77 @@
+# Football Terminal
+
+> Free UK football stats site by @tamerton (https://x.com/tamerton): the Premier League table, fixtures, results with expected goals (xG), player stats, injuries and fixture difficulty, a hub page for every Premier League club, tables for the EFL, Scottish and top European leagues, plus match reports, head-to-heads and articles. Data is refreshed every night.
+
+Latest: After gameweek 18, Arsenal lead the Premier League on 41 points, 6 points clear of Manchester City. The top four: Arsenal (41), Manchester City (35), Brighton & Hove Albion (34) and Liverpool (33). The bottom three: Fulham (13), Crystal Palace (13) and Ipswich Town (13). Top scorer: Haaland (Manchester City), 16 goals. (Updated Thu 31 Dec 2026, 17:08 GMT.)
+
+## Premier League
+
+- [Premier League table](https://football.tamertongroup.co.uk/premier-league/): live table with home, away, form and xG views
+- [Fixtures](https://football.tamertongroup.co.uk/premier-league/fixtures.html): remaining fixtures by gameweek, UK kick-off times
+- [Results](https://football.tamertongroup.co.uk/premier-league/results.html): every result with xG
+- [Stats](https://football.tamertongroup.co.uk/premier-league/stats.html): top scorers, assists, xG, clean sheets
+- [Injuries and suspensions](https://football.tamertongroup.co.uk/premier-league/injuries.html): club-by-club availability
+- [Fixture difficulty](https://football.tamertongroup.co.uk/premier-league/fixture-difficulty.html): each club's next six games
+
+## Club hubs
+
+- [Arsenal](https://football.tamertongroup.co.uk/clubs/arsenal.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Aston Villa](https://football.tamertongroup.co.uk/clubs/aston-villa.html): position, form, results with xG, fixtures, top scorers and injuries
+- [AFC Bournemouth](https://football.tamertongroup.co.uk/clubs/bournemouth.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Brentford](https://football.tamertongroup.co.uk/clubs/brentford.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Brighton & Hove Albion](https://football.tamertongroup.co.uk/clubs/brighton.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Chelsea](https://football.tamertongroup.co.uk/clubs/chelsea.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Coventry City](https://football.tamertongroup.co.uk/clubs/coventry-city.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Crystal Palace](https://football.tamertongroup.co.uk/clubs/crystal-palace.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Everton](https://football.tamertongroup.co.uk/clubs/everton.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Fulham](https://football.tamertongroup.co.uk/clubs/fulham.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Hull City](https://football.tamertongroup.co.uk/clubs/hull-city.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Ipswich Town](https://football.tamertongroup.co.uk/clubs/ipswich-town.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Leeds United](https://football.tamertongroup.co.uk/clubs/leeds-united.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Liverpool](https://football.tamertongroup.co.uk/clubs/liverpool.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Manchester City](https://football.tamertongroup.co.uk/clubs/manchester-city.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Manchester United](https://football.tamertongroup.co.uk/clubs/manchester-united.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Newcastle United](https://football.tamertongroup.co.uk/clubs/newcastle-united.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Nottingham Forest](https://football.tamertongroup.co.uk/clubs/nottingham-forest.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Tottenham Hotspur](https://football.tamertongroup.co.uk/clubs/tottenham-hotspur.html): position, form, results with xG, fixtures, top scorers and injuries
+- [Sunderland](https://football.tamertongroup.co.uk/clubs/sunderland.html): position, form, results with xG, fixtures, top scorers and injuries
+
+## Other leagues
+
+- [EFL Championship](https://football.tamertongroup.co.uk/leagues/championship.html): current table and latest results
+- [EFL League One](https://football.tamertongroup.co.uk/leagues/league-one.html): current table and latest results
+- [EFL League Two](https://football.tamertongroup.co.uk/leagues/league-two.html): current table and latest results
+- [National League](https://football.tamertongroup.co.uk/leagues/national-league.html): current table and latest results
+- [Scottish Premiership](https://football.tamertongroup.co.uk/leagues/scottish-premiership.html): current table and latest results
+- [Scottish Championship](https://football.tamertongroup.co.uk/leagues/scottish-championship.html): current table and latest results
+- [Bundesliga](https://football.tamertongroup.co.uk/leagues/bundesliga.html): current table and latest results
+- [La Liga](https://football.tamertongroup.co.uk/leagues/la-liga.html): current table and latest results
+- [Serie A](https://football.tamertongroup.co.uk/leagues/serie-a.html): current table and latest results
+- [Ligue 1](https://football.tamertongroup.co.uk/leagues/ligue-1.html): current table and latest results
+- [Ligue 2](https://football.tamertongroup.co.uk/leagues/ligue-2.html): current table and latest results
+
+## Articles
+
+- [How does 2026-27 compare with previous Premier League seasons?](https://football.tamertongroup.co.uk/articles/2026-27-premier-league-vs-previous-seasons.html)
+- [Liverpool squad check: January 2027 transfer guide](https://football.tamertongroup.co.uk/articles/liverpool-january-2027-squad-and-transfer-guide.html)
+- [Liverpool vs Manchester United: Anfield preview](https://football.tamertongroup.co.uk/articles/liverpool-v-man-utd-preview.html)
+- [Premier League end-of-year school reports 2026](https://football.tamertongroup.co.uk/articles/premier-league-end-of-year-school-reports-2026.html)
+
+## Recent match reports
+
+- [Liverpool 2-1 Tottenham Hotspur](https://football.tamertongroup.co.uk/reports/2026-12-19-liverpool-v-tottenham-hotspur.html)
+- [Chelsea 3-0 Liverpool](https://football.tamertongroup.co.uk/reports/2026-12-05-chelsea-v-liverpool.html)
+- [Liverpool 2-1 Sunderland](https://football.tamertongroup.co.uk/reports/2026-12-02-liverpool-v-sunderland.html)
+- [Hearts 3-1 Celtic](https://football.tamertongroup.co.uk/reports/2026-11-29-hearts-v-celtic.html)
+- [Everton 1-1 Liverpool](https://football.tamertongroup.co.uk/reports/2026-11-29-everton-v-liverpool.html)
+- [Arsenal 2-2 Man City](https://football.tamertongroup.co.uk/reports/2026-11-29-arsenal-v-manchester-city.html)
+- [Man United 0-4 Brentford](https://football.tamertongroup.co.uk/reports/2026-11-28-manchester-united-v-brentford.html)
+- [Club Brugge 0-3 Liverpool](https://football.tamertongroup.co.uk/reports/2026-11-25-club-brugge-v-liverpool.html)
+- [Liverpool 4-0 Man United](https://football.tamertongroup.co.uk/reports/2026-11-22-liverpool-v-manchester-united.html)
+- [Crystal Palace 1-3 Liverpool](https://football.tamertongroup.co.uk/reports/2026-11-08-crystal-palace-v-liverpool.html)
+- [All match reports](https://football.tamertongroup.co.uk/matches.html)
+
+## Optional
+
+- [Football Terminal home](https://football.tamertongroup.co.uk/): interactive dashboard with squads, managers, fan mood and Scottish football
+- [Club shop](https://football.tamertongroup.co.uk/shop.html): football books, club histories and calendars
