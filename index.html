@@ -1364,14 +1364,15 @@ function pitchHtml(xi){
 
 /* Liverpool-only availability. Applied when the squad feed still has the old text, so a later feed update is left alone. */
 const LFC_AVAIL = {
-  Virgil:{"status":"Doubt","news":"Knee — still a doubt for Coventry (H) on Sat 2 Jan; his knee needs monitoring and he has not been ruled out. (updated 31 Dec)"},
-  Gravenberch:{"status":"Injured","chance":0,"news":"Heel — out for Coventry (H) on Sat 2 Jan; no clear return date. (updated 31 Dec)"},
-  Gakpo:{"status":"Doubt","news":"Illness — could return against Coventry (H) on Sat 2 Jan, depending on his recovery. (updated 31 Dec)"},
-  "Munoz":{"status":"Doubt","news":"Illness — a minor doubt for Coventry (H) on Sat 2 Jan; may play if he has recovered. (updated 31 Dec)"},
-  Barcola:{"status":"Doubt","news":"Limped off against Aston Villa on 30 Dec and is a doubt for Coventry (H) on Sat 2 Jan; may be rested. (updated 31 Dec)"},
-  Endo:{"status":"Injured","chance":0,"news":"Out for Coventry (H) on Sat 2 Jan; expected to return to training in early January, then needs time to regain fitness. (updated 31 Dec)"},
-  Bradley:{"status":"Injured","chance":0,"news":"Knee — out for Coventry (H) on Sat 2 Jan; planned to return to full training in early January. (updated 31 Dec)"},
-  "Ekitiké":{"status":"Injured","chance":0,"news":"Achilles — out for Coventry (H) on Sat 2 Jan; his recovery is behind schedule and his return date is unclear. (updated 31 Dec)"}
+  "Virgil":{"status":"Doubt","news":"Knee — unlikely to play against Coventry (H) on Sat 2 Jan; back on the grass but has not trained properly with the team. (updated 1 Jan)"},
+  "Gravenberch":{"status":"Doubt","news":"Heel — a doubt for Coventry (H) on Sat 2 Jan, with availability still uncertain. (updated 1 Jan)"},
+  "Gakpo":{"status":"Doubt","news":"Illness — a doubt for Coventry (H) on Sat 2 Jan; has a chance of returning but availability is not confirmed. (updated 1 Jan)"},
+  "Munoz":{"status":"Doubt","news":"Illness — a doubt for Coventry (H) on Sat 2 Jan after missing the trip to Aston Villa with a temperature. (updated 1 Jan)"},
+  "Barcola":{"status":"Doubt","news":"Calf cramp — limped off against Aston Villa on 30 Dec; his fitness will be checked before Coventry (H) on Sat 2 Jan. (updated 1 Jan)"},
+  "Kerkez":{"status":"Doubt","news":"Illness — suspension served, but a doubt for Coventry (H) on Sat 2 Jan after having a temperature this week. (updated 1 Jan)"},
+  "Endo":{"status":"Injured","chance":0,"news":"Calf — out for Coventry (H) on Sat 2 Jan with a longer-term injury. (updated 1 Jan)"},
+  "Bradley":{"status":"Injured","chance":0,"news":"Knee — out for Coventry (H) on Sat 2 Jan with a longer-term injury. (updated 1 Jan)"},
+  "Ekitiké":{"status":"Injured","chance":0,"news":"Achilles — out for Coventry (H) on Sat 2 Jan with a longer-term injury. (updated 1 Jan)"}
 };
 function applyLfcAvail(list){
   (list||[]).forEach(p=>{
