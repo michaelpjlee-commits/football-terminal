@@ -2,7 +2,7 @@
 
 > Free UK football stats site by @tamerton (https://x.com/tamerton): the Premier League table, fixtures, results with expected goals (xG), player stats, injuries and fixture difficulty, a hub page for every Premier League club, tables for the EFL, Scottish and top European leagues, plus match reports, head-to-heads and articles. Data is refreshed every night.
 
-Latest: After gameweek 18, Arsenal lead the Premier League on 41 points, 6 points clear of Manchester City. The top four: Arsenal (41), Manchester City (35), Brighton & Hove Albion (34) and Liverpool (33). The bottom three: Fulham (13), Crystal Palace (13) and Ipswich Town (13). Top scorer: Haaland (Manchester City), 16 goals. (Updated Thu 31 Dec 2026, 17:08 GMT.)
+Latest: After gameweek 18, Arsenal lead the Premier League on 41 points, 6 points clear of Manchester City. The top four: Arsenal (41), Manchester City (35), Brighton & Hove Albion (34) and Leeds United (33). The bottom three: Fulham (13), Crystal Palace (13) and Ipswich Town (13). Top scorer: Haaland (Manchester City), 16 goals. (Updated Fri 01 Jan 2027, 23:03 GMT.)
 
 ## Premier League
 
@@ -54,22 +54,22 @@ Latest: After gameweek 18, Arsenal lead the Premier League on 41 points, 6 point
 
 - [How does 2026-27 compare with previous Premier League seasons?](https://football.tamertongroup.co.uk/articles/2026-27-premier-league-vs-previous-seasons.html)
 - [Liverpool squad check: January 2027 transfer guide](https://football.tamertongroup.co.uk/articles/liverpool-january-2027-squad-and-transfer-guide.html)
-- [Liverpool vs Manchester United: Anfield preview](https://football.tamertongroup.co.uk/articles/liverpool-v-man-utd-preview.html)
+- [Liverpool vs Manchester United preview, Anfield, 22 Nov 2026](https://football.tamertongroup.co.uk/articles/liverpool-v-man-utd-preview.html)
 - [Premier League end-of-year school reports 2026](https://football.tamertongroup.co.uk/articles/premier-league-end-of-year-school-reports-2026.html)
 - [Premier League SWOT: every club's strengths, weaknesses and what they must do next](https://football.tamertongroup.co.uk/articles/premier-league-swot-analysis-2026-27.html)
 
 ## Recent match reports
 
-- [Liverpool 2-1 Tottenham Hotspur](https://football.tamertongroup.co.uk/reports/2026-12-19-liverpool-v-tottenham-hotspur.html)
-- [Chelsea 3-0 Liverpool](https://football.tamertongroup.co.uk/reports/2026-12-05-chelsea-v-liverpool.html)
-- [Liverpool 2-1 Sunderland](https://football.tamertongroup.co.uk/reports/2026-12-02-liverpool-v-sunderland.html)
-- [Hearts 3-1 Celtic](https://football.tamertongroup.co.uk/reports/2026-11-29-hearts-v-celtic.html)
-- [Everton 1-1 Liverpool](https://football.tamertongroup.co.uk/reports/2026-11-29-everton-v-liverpool.html)
-- [Arsenal 2-2 Man City](https://football.tamertongroup.co.uk/reports/2026-11-29-arsenal-v-manchester-city.html)
-- [Man United 0-4 Brentford](https://football.tamertongroup.co.uk/reports/2026-11-28-manchester-united-v-brentford.html)
-- [Club Brugge 0-3 Liverpool](https://football.tamertongroup.co.uk/reports/2026-11-25-club-brugge-v-liverpool.html)
-- [Liverpool 4-0 Man United](https://football.tamertongroup.co.uk/reports/2026-11-22-liverpool-v-manchester-united.html)
-- [Crystal Palace 1-3 Liverpool](https://football.tamertongroup.co.uk/reports/2026-11-08-crystal-palace-v-liverpool.html)
+- [Liverpool 2-1 Tottenham Hotspur match report & stats, 19 Dec 2026](https://football.tamertongroup.co.uk/reports/2026-12-19-liverpool-v-tottenham-hotspur.html)
+- [Chelsea 3-0 Liverpool match report & stats, 5 Dec 2026](https://football.tamertongroup.co.uk/reports/2026-12-05-chelsea-v-liverpool.html)
+- [Liverpool 2-1 Sunderland match report & stats, 2 Dec 2026](https://football.tamertongroup.co.uk/reports/2026-12-02-liverpool-v-sunderland.html)
+- [Hearts 3-1 Celtic match report & stats, 29 Nov 2026](https://football.tamertongroup.co.uk/reports/2026-11-29-hearts-v-celtic.html)
+- [Everton 1-1 Liverpool match report & stats, 29 Nov 2026](https://football.tamertongroup.co.uk/reports/2026-11-29-everton-v-liverpool.html)
+- [Arsenal 2-2 Man City match report & stats, 29 Nov 2026](https://football.tamertongroup.co.uk/reports/2026-11-29-arsenal-v-manchester-city.html)
+- [Man United 0-4 Brentford match report & stats, 28 Nov 2026](https://football.tamertongroup.co.uk/reports/2026-11-28-manchester-united-v-brentford.html)
+- [Club Brugge 0-3 Liverpool match report & stats, 25 Nov 2026](https://football.tamertongroup.co.uk/reports/2026-11-25-club-brugge-v-liverpool.html)
+- [Liverpool 4-0 Man United match report & stats, 22 Nov 2026](https://football.tamertongroup.co.uk/reports/2026-11-22-liverpool-v-manchester-united.html)
+- [Crystal Palace 1-3 Liverpool match report & stats, 8 Nov 2026](https://football.tamertongroup.co.uk/reports/2026-11-08-crystal-palace-v-liverpool.html)
 - [All match reports](https://football.tamertongroup.co.uk/matches.html)
 
 ## Optional
