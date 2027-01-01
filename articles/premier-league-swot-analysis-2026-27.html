@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premier League SWOT: every club's strengths, weaknesses and what they must do next | Football Terminal</title>
+<meta name="description" content="SWOT analysis of all 20 Premier League clubs after 18 games: strengths, weaknesses, opportunities, threats and recommendations, plus who is beating their xG and who isn't.">
+<link rel="canonical" href="https://football.tamertongroup.co.uk/articles/premier-league-swot-analysis-2026-27.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Football Terminal">
+<meta property="og:title" content="Premier League SWOT: every club's strengths, weaknesses and what they must do next">
+<meta property="og:description" content="Arsenal lead on 41 points, but Brighton are the biggest over-performers against xG and Forest the biggest under-performers. Strengths, weaknesses and next steps for all 20 clubs.">
+<meta property="og:url" content="https://football.tamertongroup.co.uk/articles/premier-league-swot-analysis-2026-27.html">
+<meta property="article:published_time" content="2027-01-01">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@tamerton">
+<meta name="twitter:title" content="Premier League SWOT: every club's strengths, weaknesses and what they must do next">
+<meta name="twitter:description" content="Arsenal lead on 41 points, but Brighton are the biggest over-performers against xG and Forest the biggest under-performers. Strengths, weaknesses and next steps for all 20 clubs.">
+<style>
+:root{
+  --bg:#05070a; --panel:#0b1016; --panel2:#0e151d; --line:#1a2a33;
+  --green:#00ff9c; --gold:#ffc940; --red:#ff4d6d; --blue:#4cc9f0;
+  --txt:#d7e3ea; --dim:#8aa0ad;
+  --mono:"JetBrains Mono","Fira Code","SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:"Inter","Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+body{
+  background-image:
+    linear-gradient(rgba(0,255,156,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,255,156,.035) 1px,transparent 1px),
+    radial-gradient(ellipse at top,rgba(0,255,156,.08),transparent 60%);
+  background-size:32px 32px,32px 32px,100% 100%;
+}
+.top{padding:14px 22px;border-bottom:1px solid var(--line);background:rgba(5,7,10,.85);font-family:var(--mono);font-size:13px;letter-spacing:.08em}
+.top a{color:var(--green);text-decoration:none}
+.top a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:34px 20px 60px}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--green);margin:0 0 10px}
+h1{font-size:2.4rem;line-height:1.15;margin:0 0 14px;font-weight:800;color:#f0f8fa}
+.standfirst{font-size:1.15rem;color:#b9c9d3;margin:0 0 14px}
+.meta{font-family:var(--mono);font-size:12px;color:var(--dim);letter-spacing:.06em;margin:0 0 26px}
+.meta b{color:var(--green);font-weight:600}
+h2{font-size:1.45rem;margin:2.4rem 0 .8rem;font-weight:800;color:#f0f8fa;padding-left:12px;border-left:3px solid var(--green)}
+p,li{font-size:1.02rem}
+a{color:var(--blue)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0 10px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 14px;text-align:center}
+.kpi .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.kpi .val{font-size:2.3rem;font-weight:800;margin:6px 0 4px;line-height:1}
+.kpi .sub{font-size:.85rem;color:var(--dim)}
+.c-blue{color:var(--blue)} .c-gold{color:var(--gold)} .c-green{color:var(--green)} .c-red{color:var(--red)}
+figure{margin:24px 0 28px}
+figure img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}
+figcaption{font-family:var(--mono);font-size:12px;color:var(--dim);margin-top:8px}
+.scroll{overflow-x:auto;margin:18px 0 24px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:560px}
+th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);background:var(--panel2)}
+th:first-child,td:first-child,th.l,td.l{text-align:left}
+tr.now td{color:var(--gold);font-weight:700;background:rgba(255,201,64,.06)}
+tr.avg td{color:#b9c9d3;font-style:italic}
+.callout{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;padding:14px 18px;margin:20px 0}
+.callout b{color:var(--gold)}
+ul.facts{padding-left:1.2rem}
+ul.facts li{margin-bottom:.5rem}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--dim)}
+footer a{color:var(--green);text-decoration:none}
+@media (max-width:760px){
+  h1{font-size:1.8rem}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+<link rel="stylesheet" href="/assets/shop/shop.css">
+<script data-ft-seo="1" type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Premier League SWOT: every club's strengths, weaknesses and what they must do next","description":"SWOT analysis of all 20 Premier League clubs after 18 games: strengths, weaknesses, opportunities, threats and recommendations, plus who is beating their xG and who isn't.","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Person","name":"@tamerton","url":"https://x.com/tamerton"},"publisher":{"@type":"Organization","name":"Football Terminal","url":"https://football.tamertongroup.co.uk/","sameAs":["https://x.com/tamerton"]},"mainEntityOfPage":"https://football.tamertongroup.co.uk/articles/premier-league-swot-analysis-2026-27.html","inLanguage":"en-GB","about":{"@type":"SportsOrganization","name":"Premier League"}}</script>
+<script data-ft-seo="1" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Football Terminal","item":"https://football.tamertongroup.co.uk/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://football.tamertongroup.co.uk/articles/"},{"@type":"ListItem","position":3,"name":"Premier League SWOT: every club's strengths, weaknesses and what they must do next","item":"https://football.tamertongroup.co.uk/articles/premier-league-swot-analysis-2026-27.html"}]}</script>
+<style>article img{max-width:100%;height:auto}.ft-related{margin:18px 0;font-size:14px}.ft-related a{margin-right:12px}</style>
+<style>
+.scroll{-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;max-width:100%}
+table.glance{min-width:760px}
+table.glance td.l,table.ou td.l{white-space:normal;min-width:260px}
+table.ou{min-width:320px}
+td.pos{color:var(--green);font-weight:700}
+td.neg{color:var(--red);font-weight:700}
+.jump{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:20px 0}
+.jump ol{columns:3;column-gap:24px;margin:6px 0 0;padding-left:1.6rem}
+.jump li{margin:3px 0;break-inside:avoid}
+.jump .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.club{background:linear-gradient(180deg,#101820,#0b1016);border:1px solid var(--line);border-radius:14px;padding:18px 18px 10px;margin:22px 0 26px;position:relative;scroll-margin-top:12px}
+.club:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;background:var(--green);border-radius:2px}
+.ch{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;border-bottom:1px dashed #2a3d48;padding:0 0 10px 8px;margin-bottom:12px}
+.cn{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:0 0 4px}
+.club h2{font-size:1.55rem;margin:0;border:0;padding:0}
+.club h2 a{color:#f0f8fa;text-decoration:none}
+.club h2 a:hover{text-decoration:underline}
+.cp{font-family:var(--mono);font-size:13px;color:var(--gold);margin:6px 0 0;white-space:nowrap}
+.verdict{font-size:1.08rem;color:#e6eef3;font-style:italic;padding-left:8px;margin:0 0 10px}
+.keyline{font-family:var(--mono);font-size:12.5px;color:#b9c9d3;padding-left:8px;margin:0 0 6px}
+.proj{font-family:var(--mono);font-size:12.5px;color:var(--dim);padding-left:8px;margin:0 0 14px}
+.swot{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-left:8px}
+.sw{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.sw h3{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px}
+.sw ul{margin:0;padding-left:1.1rem}
+.sw li{font-size:.97rem;margin-bottom:.4rem}
+.s-s h3,.s-o h3{color:var(--green)} .s-w h3,.s-t h3{color:var(--red)}
+.recs{padding-left:8px;margin-top:14px}
+.recs h3{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.recs ol{margin:0;padding-left:1.3rem}
+.recs li{margin-bottom:.35rem}
+.clublinks{font-family:var(--mono);font-size:12px;color:var(--dim);padding-left:8px;margin:14px 0 6px}
+.note{font-family:var(--mono);font-size:13px;color:var(--dim);margin:28px 0 0}
+@media (max-width:760px){
+  .swot{grid-template-columns:1fr}
+  .jump ol{columns:2}
+  .ch{flex-direction:column}
+}
+</style>
+<style>/* mobile-scroll-fix */ html,body{overflow-x:clip}</style>
+</head>
+<body>
+<div class="top"><a href="https://football.tamertongroup.co.uk">&#9666; Football Terminal</a> &nbsp;/&nbsp; <a href="/articles/">Articles</a></div>
+<article class="wrap">
+  <p class="kicker">Premier League &middot; SWOT analysis &middot; Every club</p>
+  <h1>Premier League SWOT: every club's strengths, weaknesses and what they must do next</h1>
+  <p class="standfirst">After 18 games, the <a href="/premier-league/">Premier League table</a> tells one story and the underlying numbers tell another. This SWOT analysis looks at the strengths, weaknesses, opportunities and threats for all 20 clubs, and sets out what each one needs to do next.</p>
+  <p class="meta">Data as of Thursday 31 December 2026, 17:08 UK, after gameweek 18 &middot; by <b>@tamerton</b></p>
+
+  <h2>The headline findings</h2>
+  <p><strong>Arsenal are clear at the top.</strong> They lead on 41 points, six ahead of Man City on 35, with Brighton third on 34 and Liverpool fourth on 33. Arsenal also have the best xG difference in the league at +13.2 and have lost only once in 18 games. The 31 December projection gives them a 56.6% chance of winning the title, ahead of Brighton on 23.1%, Man City on 10.2% and Liverpool on 6.4%. The warning sign is form: Arsenal have drawn five of their last nine games, and so have Man City.</p>
+  <p><strong>Some clubs are doing far better than their chances suggest.</strong> Comparing each club's goal difference with its xG difference, Brighton (+13.2), Brentford (+12.2) and Hull City (+11.6) are the biggest over-performers, mostly because they have conceded far fewer goals than their xGA. Brighton have let in 12 goals from 24.8 xGA.</p>
+  <p><strong>Others are getting less than they deserve.</strong> Nott'm Forest (&minus;11.9), Man Utd (&minus;10.1) and Bournemouth (&minus;8.5) are the biggest under-performers, mainly through poor finishing. Forest have scored 19 goals from 29.9 xG, 10.9 fewer than the chances were worth, the worst finishing gap in the league. On finishing alone, Chelsea are at the other end, with 37 goals from 27.7 xG, 9.3 more than expected.</p>
+  <p><strong>Liverpool are creating like contenders but not scoring like them.</strong> They have the second-highest xG in the league at 35.5, yet have scored 29, 6.5 fewer than the chances were worth. They do have the second-kindest next six fixtures in the league by opponents' league position.</p>
+  <p><strong>At the bottom, four clubs are on 16 points or fewer.</strong> Coventry (16), Fulham, Crystal Palace and Ipswich (all 13) make up the bottom four, and the 31 December projection gives Ipswich the highest relegation chance in the league at 79.3%.</p>
+
+  <h2 id="glance">League at a glance</h2>
+  <div class="scroll"><table class="glance">
+  <thead><tr><th>#</th><th class="l">Club</th><th>Pts</th><th>W-D-L</th><th>Goals</th><th>xG</th><th>xGA</th><th>xGD</th><th>Form</th><th class="l">Verdict</th></tr></thead>
+  <tbody>
+<tr><td>1</td><td class="l"><a href="#arsenal">Arsenal</a></td><td>41</td><td>12-5-1</td><td>31-16</td><td>32.8</td><td>19.6</td><td>+13.2</td><td>D W W D W</td><td class="l">Clear leaders with the best underlying numbers, but five draws in the last nine.</td></tr>
+<tr><td>2</td><td class="l"><a href="#man-city">Man City</a></td><td>35</td><td>10-5-3</td><td>34-22</td><td>34.5</td><td>22.1</td><td>+12.5</td><td>D D W W D</td><td class="l">Haaland is carrying the goals, but five draws in the last nine have let Arsenal go clear.</td></tr>
+<tr><td>3</td><td class="l"><a href="#brighton">Brighton</a></td><td>34</td><td>10-4-4</td><td>37-12</td><td>36.6</td><td>24.8</td><td>+11.8</td><td>D W W W D</td><td class="l">The league's best attack and best defence, and the biggest over-performers against xG.</td></tr>
+<tr><td>4</td><td class="l"><a href="#liverpool">Liverpool</a></td><td>33</td><td>9-6-3</td><td>29-19</td><td>35.5</td><td>24.5</td><td>+11.0</td><td>L D W D W</td><td class="l">Creating chances like a title contender but scoring fewer than the xG says; a kind run is coming.</td></tr>
+<tr><td>5</td><td class="l"><a href="#leeds">Leeds</a></td><td>30</td><td>8-6-4</td><td>27-14</td><td>28.8</td><td>19.9</td><td>+8.9</td><td>W D W L W</td><td class="l">Unbeaten at home and strong in defence, with a real chance of Europe.</td></tr>
+<tr><td>6</td><td class="l"><a href="#brentford">Brentford</a></td><td>29</td><td>7-8-3</td><td>32-18</td><td>30.6</td><td>28.8</td><td>+1.8</td><td>D W L D W</td><td class="l">Hard to beat and scoring well, but results are well ahead of the underlying numbers.</td></tr>
+<tr><td>7</td><td class="l"><a href="#chelsea">Chelsea</a></td><td>29</td><td>9-2-7</td><td>37-30</td><td>27.7</td><td>27.5</td><td>+0.2</td><td>W D L W W</td><td class="l">Scoring freely and in good form, but they have lost seven and concede too many.</td></tr>
+<tr><td>8</td><td class="l"><a href="#aston-villa">Aston Villa</a></td><td>28</td><td>7-7-4</td><td>33-28</td><td>29.4</td><td>28.8</td><td>+0.5</td><td>D W W W L</td><td class="l">Scoring well and better away than at home, with the kindest run of fixtures coming.</td></tr>
+<tr><td>9</td><td class="l"><a href="#newcastle">Newcastle</a></td><td>26</td><td>7-5-6</td><td>28-25</td><td>22.8</td><td>29.2</td><td>&minus;6.4</td><td>L W W L D</td><td class="l">Results are well ahead of the underlying numbers, and the home form is poor.</td></tr>
+<tr><td>10</td><td class="l"><a href="#bournemouth">Bournemouth</a></td><td>26</td><td>7-5-6</td><td>24-23</td><td>33.4</td><td>23.9</td><td>+9.5</td><td>L L D L W</td><td class="l">The underlying numbers say they should be higher, but the chances are not going in.</td></tr>
+<tr><td>11</td><td class="l"><a href="#hull-city">Hull City</a></td><td>25</td><td>6-7-5</td><td>23-22</td><td>18.9</td><td>29.5</td><td>&minus;10.6</td><td>W W L D L</td><td class="l">Comfortably mid-table, but the underlying numbers are among the worst in the league.</td></tr>
+<tr><td>12</td><td class="l"><a href="#spurs">Spurs</a></td><td>24</td><td>6-6-6</td><td>19-18</td><td>25.3</td><td>20.3</td><td>+4.9</td><td>D L L W D</td><td class="l">Solid at the back but blunt in attack, with a kind run after Man City.</td></tr>
+<tr><td>13</td><td class="l"><a href="#nottingham-forest">Nott'm Forest</a></td><td>19</td><td>4-7-7</td><td>19-25</td><td>29.9</td><td>24.0</td><td>+5.9</td><td>D D W L D</td><td class="l">Creating far more than they score, and the biggest under-performers against xG.</td></tr>
+<tr><td>14</td><td class="l"><a href="#everton">Everton</a></td><td>19</td><td>4-7-7</td><td>18-25</td><td>23.5</td><td>28.0</td><td>&minus;4.5</td><td>D L L L D</td><td class="l">Sliding, especially away from home, and short of goals.</td></tr>
+<tr><td>15</td><td class="l"><a href="#man-utd">Man Utd</a></td><td>17</td><td>4-5-9</td><td>25-35</td><td>32.5</td><td>32.4</td><td>+0.1</td><td>W L L W W</td><td class="l">No away win all season and the hardest run coming, despite creating plenty.</td></tr>
+<tr><td>16</td><td class="l"><a href="#sunderland">Sunderland</a></td><td>17</td><td>4-5-9</td><td>16-27</td><td>23.2</td><td>28.8</td><td>&minus;5.5</td><td>W D D W L</td><td class="l">The lowest scorers in the league, though form has picked up recently.</td></tr>
+<tr><td>17</td><td class="l"><a href="#coventry-city">Coventry City</a></td><td>16</td><td>5-1-12</td><td>19-40</td><td>20.0</td><td>32.9</td><td>&minus;12.9</td><td>L L D L L</td><td class="l">Leaking goals and short of draws, and in the relegation fight.</td></tr>
+<tr><td>18</td><td class="l"><a href="#fulham">Fulham</a></td><td>13</td><td>2-7-9</td><td>16-29</td><td>23.2</td><td>33.0</td><td>&minus;9.8</td><td>D L L L L</td><td class="l">Winless in nine and struggling at home, in the bottom three.</td></tr>
+<tr><td>19</td><td class="l"><a href="#crystal-palace">Crystal Palace</a></td><td>13</td><td>3-4-11</td><td>23-41</td><td>22.7</td><td>37.8</td><td>&minus;15.1</td><td>D W D D L</td><td class="l">The leakiest defence in the league, with key players missing.</td></tr>
+<tr><td>20</td><td class="l"><a href="#ipswich-town">Ipswich Town</a></td><td>13</td><td>3-4-11</td><td>18-39</td><td>19.9</td><td>35.5</td><td>&minus;15.6</td><td>L L L D L</td><td class="l">Bottom, winless in nine, and the worst underlying numbers in the league.</td></tr>
+  </tbody></table></div>
+  <p class="note">Form reads oldest to newest. xGD is xG difference: chances created minus chances allowed. On a phone, swipe the table sideways to see every column.</p>
+
+  <h2>Who is beating their xG, and who isn't</h2>
+  <p>The table below shows goal difference minus xG difference. Above zero means results are better than the chances created and allowed; below zero means worse.</p>
+  <div class="scroll"><table class="ou">
+  <thead><tr><th class="l">Club</th><th>GD minus xGD</th></tr></thead>
+  <tbody>
+<tr><td class="l">Brighton</td><td class="pos">+13.2</td></tr>
+<tr><td class="l">Brentford</td><td class="pos">+12.2</td></tr>
+<tr><td class="l">Hull City</td><td class="pos">+11.6</td></tr>
+<tr><td class="l">Newcastle</td><td class="pos">+9.4</td></tr>
+<tr><td class="l">Chelsea</td><td class="pos">+6.8</td></tr>
+<tr><td class="l">Aston Villa</td><td class="pos">+4.4</td></tr>
+<tr><td class="l">Leeds</td><td class="pos">+4.1</td></tr>
+<tr><td class="l">Arsenal</td><td class="pos">+1.8</td></tr>
+<tr><td class="l">Man City</td><td class="neg">&minus;0.4</td></tr>
+<tr><td class="l">Liverpool</td><td class="neg">&minus;1.0</td></tr>
+<tr><td class="l">Everton</td><td class="neg">&minus;2.5</td></tr>
+<tr><td class="l">Crystal Palace</td><td class="neg">&minus;2.9</td></tr>
+<tr><td class="l">Fulham</td><td class="neg">&minus;3.2</td></tr>
+<tr><td class="l">Spurs</td><td class="neg">&minus;4.0</td></tr>
+<tr><td class="l">Sunderland</td><td class="neg">&minus;5.4</td></tr>
+<tr><td class="l">Ipswich Town</td><td class="neg">&minus;5.4</td></tr>
+<tr><td class="l">Coventry City</td><td class="neg">&minus;8.1</td></tr>
+<tr><td class="l">Bournemouth</td><td class="neg">&minus;8.5</td></tr>
+<tr><td class="l">Man Utd</td><td class="neg">&minus;10.1</td></tr>
+<tr><td class="l">Nott'm Forest</td><td class="neg">&minus;11.9</td></tr>
+  </tbody></table></div>
+
+  <h2 id="jump">Jump to a club</h2>
+  <nav class="jump" aria-label="Jump to a club"><span class="lbl">All 20 clubs, in league order</span><ol><li><a href="#arsenal">Arsenal</a></li><li><a href="#man-city">Man City</a></li><li><a href="#brighton">Brighton</a></li><li><a href="#liverpool">Liverpool</a></li><li><a href="#leeds">Leeds</a></li><li><a href="#brentford">Brentford</a></li><li><a href="#chelsea">Chelsea</a></li><li><a href="#aston-villa">Aston Villa</a></li><li><a href="#newcastle">Newcastle</a></li><li><a href="#bournemouth">Bournemouth</a></li><li><a href="#hull-city">Hull City</a></li><li><a href="#spurs">Spurs</a></li><li><a href="#nottingham-forest">Nott'm Forest</a></li><li><a href="#everton">Everton</a></li><li><a href="#man-utd">Man Utd</a></li><li><a href="#sunderland">Sunderland</a></li><li><a href="#coventry-city">Coventry City</a></li><li><a href="#fulham">Fulham</a></li><li><a href="#crystal-palace">Crystal Palace</a></li><li><a href="#ipswich-town">Ipswich Town</a></li></ol></nav>
+
+<section class="club" id="arsenal">
+  <header class="ch"><div><p class="cn">Club 1 of 20</p><h2><a href="/clubs/arsenal.html">1. Arsenal</a></h2></div><p class="cp">41 points &middot; 12-5-1</p></header>
+  <p class="verdict">Clear leaders with the best underlying numbers, but five draws in the last nine.</p>
+  <p class="keyline">1st, 41 pts · W12 D5 L1 · goals 31-16 · xG 32.8, xGA 19.6 · 7 clean sheets · form D W W D W</p>
+  <p class="proj">31 Dec projection: 56.6% to win the title, 96.2% to finish top four.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Best xG difference in the league at +13.2, and only one defeat in 18 games.</li><li>Unbeaten at home: 7 wins and 1 draw from 8, with 7 goals conceded.</li><li>Best away record in the league: 19 points from 10 games.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Five draws in the last nine games, after winning eight of the first nine.</li><li>No clean sheet in the last six games, and only one in the last nine.</li><li>Goals are spread around: Havertz leads with 7, and nobody else has more than 5.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Two home games next, against Ipswich (20th) and Brentford (6th), then Hull away.</li><li>Saka is listed as expected back on 2 Jan.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Man City away on 31 Jan and Liverpool at home on 7 Feb.</li><li>The five draws show they can be held, even by sides below them: Palace, Spurs, Brentford and Newcastle all took points.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Turn draws into wins before the City and Liverpool games, so the 6-point lead over City is protected.</li><li>Get back to clean sheets: only one in the last nine games.</li><li>Use the Ipswich and Brentford home games to build the gap while the lead is 6 points.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/arsenal.html">Arsenal hub</a> &middot; <a href="#man-city">&darr; Man City</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="man-city">
+  <header class="ch"><div><p class="cn">Club 2 of 20</p><h2><a href="/clubs/manchester-city.html">2. Man City</a></h2></div><p class="cp">35 points &middot; 10-5-3</p></header>
+  <p class="verdict">Haaland is carrying the goals, but five draws in the last nine have let Arsenal go clear.</p>
+  <p class="keyline">2nd, 35 pts · W10 D5 L3 · goals 34-22 · xG 34.5, xGA 22.1 · 5 clean sheets · form D D W W D</p>
+  <p class="proj">31 Dec projection: 10.2% to win the title, 69.6% to finish top four.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Haaland has 16 league goals from 13.61 xG, the most in the division.</li><li>Second-best xG difference at +12.5.</li><li>Unbeaten in the last six: 3 wins and 3 draws.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Six points behind Arsenal.</li><li>Five draws in the last nine games, winning only three.</li><li>Heavily reliant on one scorer: Haaland 16, Cherki next on 5.</li><li>Only 5 clean sheets, 12th in the league.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Spurs at home on 3 Jan, then Forest at home on 16 Jan and Fulham away on 7 Feb.</li><li>Arsenal at home on 31 Jan is a chance to cut the gap.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Leeds away on 6 Jan: Leeds are unbeaten at home (5 wins, 3 draws).</li><li>Brighton away on 23 Jan: Brighton have won 6 of 8 at home and conceded only 3 there.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Find goals beyond Haaland, who has 16 of the team's 34.</li><li>Cut out the draws: five in the last nine games.</li><li>Keep more clean sheets, with only 5 so far.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/manchester-city.html">Manchester City hub</a> &middot; <a href="#arsenal">&uarr; Arsenal</a> &middot; <a href="#brighton">&darr; Brighton</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="brighton">
+  <header class="ch"><div><p class="cn">Club 3 of 20</p><h2><a href="/clubs/brighton.html">3. Brighton</a></h2></div><p class="cp">34 points &middot; 10-4-4</p></header>
+  <p class="verdict">The league's best attack and best defence, and the biggest over-performers against xG.</p>
+  <p class="keyline">3rd, 34 pts · W10 D4 L4 · goals 37-12 · xG 36.6, xGA 24.8 · 11 clean sheets · form D W W W D</p>
+  <p class="proj">31 Dec projection: 23.1% to win the title, 86.8% to finish top four.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Most goals scored (37) and fewest conceded (12) in the league.</li><li>Most clean sheets (11) and the best xG (36.6).</li><li>At home: 6 wins from 8, with only 3 goals conceded.</li><li>Unbeaten in the last six: 3 wins and 3 draws.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Conceded 12 goals from 24.8 xGA, so the defence has outperformed the chances it has allowed by 12.8.</li><li>Lost three away games, at Chelsea, Liverpool and Hull.</li><li>Six players flagged: Dunk, Mitoma and Ferguson are injured, and Tzimas is doubtful.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Man Utd at home on 2 Jan, then Bournemouth at home on 5 Jan.</li><li>7 points clear of 5th-placed Leeds.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>A harder run later in January: Brentford away, Man City at home and Newcastle away.</li><li>If goals conceded move back towards the 24.8 xGA, results could tighten.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Keep the defensive record going, but don't rely on conceding 12.8 fewer than xGA for the rest of the season.</li><li>Manage the injury list, with Dunk, Mitoma and Ferguson all out.</li><li>Bank points in the two home games before the tougher late-January run.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/brighton.html">Brighton hub</a> &middot; <a href="#man-city">&uarr; Man City</a> &middot; <a href="#liverpool">&darr; Liverpool</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="liverpool">
+  <header class="ch"><div><p class="cn">Club 4 of 20</p><h2><a href="/clubs/liverpool.html">4. Liverpool</a></h2></div><p class="cp">33 points &middot; 9-6-3</p></header>
+  <p class="verdict">Creating chances like a title contender but scoring fewer than the xG says; a kind run is coming.</p>
+  <p class="keyline">4th, 33 pts · W9 D6 L3 · goals 29-19 · xG 35.5, xGA 24.5 · 6 clean sheets · form L D W D W</p>
+  <p class="proj">31 Dec projection: 6.4% to win the title, 60.2% to finish top four.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Second-highest xG in the league at 35.5.</li><li>Best away record after Arsenal: 18 points from 9, with 5 wins and 1 defeat.</li><li>Six draws, but only three defeats.</li><li>Won 5 of the last 9, scoring 18.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Scored 29 goals from 35.5 xG, 6.5 fewer than the chances were worth.</li><li>Isak has 7 goals from 10.19 xG.</li><li>Only 12 goals in 9 home games, and 4 home wins.</li><li>Nine players flagged, including Ekitiké, Gravenberch and Bradley injured, and Virgil doubtful.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>The second-kindest next six games by opponents' league position (average 13.7): Coventry, Sunderland, Crystal Palace, Man Utd and Everton before Arsenal away.</li><li>Endo is listed as expected back on 30 Jan.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Arsenal away on 7 Feb.</li><li>The injury list: nine players flagged ahead of a busy January.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Turn the chances into goals: 6.5 fewer goals than xG, and Isak 3.2 below his xG.</li><li>Use the kind run up to 30 Jan to close the gap on the top three.</li><li>Improve the home scoring: 12 goals in 9 home games.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/liverpool.html">Liverpool hub</a> &middot; <a href="#brighton">&uarr; Brighton</a> &middot; <a href="#leeds">&darr; Leeds</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="leeds">
+  <header class="ch"><div><p class="cn">Club 5 of 20</p><h2><a href="/clubs/leeds-united.html">5. Leeds</a></h2></div><p class="cp">30 points &middot; 8-6-4</p></header>
+  <p class="verdict">Unbeaten at home and strong in defence, with a real chance of Europe.</p>
+  <p class="keyline">5th, 30 pts · W8 D6 L4 · goals 27-14 · xG 28.8, xGA 19.9 · 8 clean sheets · form W D W L W</p>
+  <p class="proj">31 Dec projection: 38.7% to finish top four, 57.3% to finish top five.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Unbeaten at home: 5 wins and 3 draws from 8, with 4 goals conceded.</li><li>Second-fewest goals conceded (14) and second-most clean sheets (8).</li><li>Won 6 of the last 9, scoring 18 and conceding 6.</li><li>Calvert-Lewin has 10 goals.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Away record is ordinary: 3 wins, 3 draws and 4 defeats from 10.</li><li>Scored 27 from 28.8 xG.</li><li>Only two players flagged, but both are injured: Aaronson and Mateo Joseph.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Leeds v Everton on 1 Jan was 3-0 to Leeds with 16 minutes left when checked, but is not included here.</li><li>Coventry away on 31 Jan.</li><li>Only 1 point behind Liverpool in 4th.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Man City at home on 6 Jan and Chelsea at home on 25 Jan.</li><li>Brighton, in 3rd, are 4 points ahead.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Protect the home record, which has brought 18 points from 8 games.</li><li>Improve away from home: 12 points from 10 games.</li><li>Keep Calvert-Lewin supplied: he has 10 of the team's 27 goals.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/leeds-united.html">Leeds United hub</a> &middot; <a href="#liverpool">&uarr; Liverpool</a> &middot; <a href="#brentford">&darr; Brentford</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="brentford">
+  <header class="ch"><div><p class="cn">Club 6 of 20</p><h2><a href="/clubs/brentford.html">6. Brentford</a></h2></div><p class="cp">29 points &middot; 7-8-3</p></header>
+  <p class="verdict">Hard to beat and scoring well, but results are well ahead of the underlying numbers.</p>
+  <p class="keyline">6th, 29 pts · W7 D8 L3 · goals 32-18 · xG 30.6, xGA 28.8 · 7 clean sheets · form D W L D W</p>
+  <p class="proj">31 Dec projection: 21.9% to finish top four, 37.2% to finish top five.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Only three defeats in 18 games.</li><li>32 goals scored (5th) and 18 conceded (4th).</li><li>Won only once away but lost only once away: 3 wins and 5 draws from 9.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Eight draws, the most in the league.</li><li>Conceded 18 from 28.8 xGA, 10.8 fewer than the chances allowed, and xG difference is only +1.8.</li><li>Six players injured, including four defenders: Hickey, Schuster, Collins and Henry.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Crystal Palace at home on 2 Jan.</li><li>Everton away, Man Utd at home and Forest away later in January and early February.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Arsenal away on 5 Jan and Brighton at home on 18 Jan.</li><li>If goals conceded rise towards the xGA, points could slow.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Turn some of the eight draws into wins.</li><li>Shore up the defence in case goals conceded move towards the 28.8 xGA.</li><li>Cover the four injured defenders.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/brentford.html">Brentford hub</a> &middot; <a href="#leeds">&uarr; Leeds</a> &middot; <a href="#chelsea">&darr; Chelsea</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="chelsea">
+  <header class="ch"><div><p class="cn">Club 7 of 20</p><h2><a href="/clubs/chelsea.html">7. Chelsea</a></h2></div><p class="cp">29 points &middot; 9-2-7</p></header>
+  <p class="verdict">Scoring freely and in good form, but they have lost seven and concede too many.</p>
+  <p class="keyline">7th, 29 pts · W9 D2 L7 · goals 37-30 · xG 27.7, xGA 27.5 · 4 clean sheets · form W D L W W</p>
+  <p class="proj">31 Dec projection: 12.7% to finish top four.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Joint-most goals in the league with 37, from only 27.7 xG: 9.3 more than the chances were worth.</li><li>Won 4 of the last 6, scoring 15 and conceding 7.</li><li>João Pedro has 9 goals and Rogers 7.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Seven defeats, and only two draws.</li><li>30 goals conceded, 16th in the league, and only 4 clean sheets.</li><li>Six players flagged, including James and Emegha injured.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Crystal Palace away on 6 Jan and Sunderland at home on 16 Jan.</li><li>Level on points with Brentford in 6th.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Newcastle at home on 3 Jan, Leeds away on 25 Jan and Man Utd away on 6 Feb.</li><li>The finishing rate is well above xG, so scoring could cool.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Tighten up at the back: 30 conceded and only 4 clean sheets.</li><li>Don't count on scoring 9.3 more than xG to continue.</li><li>Turn more games into draws rather than defeats: seven losses and only two draws.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/chelsea.html">Chelsea hub</a> &middot; <a href="#brentford">&uarr; Brentford</a> &middot; <a href="#aston-villa">&darr; Aston Villa</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="aston-villa">
+  <header class="ch"><div><p class="cn">Club 8 of 20</p><h2><a href="/clubs/aston-villa.html">8. Aston Villa</a></h2></div><p class="cp">28 points &middot; 7-7-4</p></header>
+  <p class="verdict">Scoring well and better away than at home, with the kindest run of fixtures coming.</p>
+  <p class="keyline">8th, 28 pts · W7 D7 L4 · goals 33-28 · xG 29.4, xGA 28.8 · 6 clean sheets · form D W W W L</p>
+  <p class="proj">31 Dec projection: 5.1% to finish top four.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>33 goals, 4th in the league.</li><li>Better away than at home: 15 points from 8 away games, against 13 from 10 at home.</li><li>Won 4 of the last 6 before the Liverpool defeat, scoring 17.</li><li>N.Jackson has 10 goals and Manzambi 9 assists.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Lost 2-5 at home to Liverpool.</li><li>Home record: 3 wins, 4 draws and 3 defeats, with 16 conceded.</li><li>28 goals conceded.</li><li>Mings is suspended until 16 Jan, and Goretzka and Onana are injured.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>The kindest next six games in the league by opponents' league position (average 15.5): Bournemouth, Everton, Man Utd, Fulham, Ipswich and Sunderland.</li><li>Goretzka is listed as expected back on 16 Jan.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Only 1 point behind Chelsea and Brentford, but Bournemouth and Newcastle are only 2 behind.</li><li>Mings suspended until 16 Jan.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Make the kind run count: it is the best chance to climb towards the top six.</li><li>Fix the home form: 13 points from 10 home games.</li><li>Cope without Mings until 16 Jan.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/aston-villa.html">Aston Villa hub</a> &middot; <a href="#chelsea">&uarr; Chelsea</a> &middot; <a href="#newcastle">&darr; Newcastle</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="newcastle">
+  <header class="ch"><div><p class="cn">Club 9 of 20</p><h2><a href="/clubs/newcastle-united.html">9. Newcastle</a></h2></div><p class="cp">26 points &middot; 7-5-6</p></header>
+  <p class="verdict">Results are well ahead of the underlying numbers, and the home form is poor.</p>
+  <p class="keyline">9th, 26 pts · W7 D5 L6 · goals 28-25 · xG 22.8, xGA 29.2 · 4 clean sheets · form L W W L D</p>
+  <p class="proj">31 Dec projection: 1.2% to finish top four.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Strong away: 16 points from 8, with 5 wins.</li><li>Scored 28 from 22.8 xG, 5.2 more than the chances were worth.</li><li>Barnes has 10 goals.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Poor at home: 2 wins, 4 draws and 4 defeats from 10, and no clean sheet at home.</li><li>xG difference is -6.4, 15th in the league, despite sitting 9th.</li><li>Burn is suspended until 16 Jan, and Livramento is injured.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Fulham at home on 16 Jan and Everton away on 7 Feb.</li><li>Only 2 points behind Villa in 8th.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Chelsea away on 3 Jan and Man Utd away on 7 Jan.</li><li>Arsenal away on 23 Jan and Brighton at home on 30 Jan.</li><li>Results running ahead of xG may not last.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Fix the home form: 10 points from 10 games and no home clean sheet.</li><li>Create more: xG of 22.8 is 16th in the league.</li><li>Cover for Burn until 16 Jan.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/newcastle-united.html">Newcastle United hub</a> &middot; <a href="#aston-villa">&uarr; Aston Villa</a> &middot; <a href="#bournemouth">&darr; Bournemouth</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="bournemouth">
+  <header class="ch"><div><p class="cn">Club 10 of 20</p><h2><a href="/clubs/bournemouth.html">10. Bournemouth</a></h2></div><p class="cp">26 points &middot; 7-5-6</p></header>
+  <p class="verdict">The underlying numbers say they should be higher, but the chances are not going in.</p>
+  <p class="keyline">10th, 26 pts · W7 D5 L6 · goals 24-23 · xG 33.4, xGA 23.9 · 6 clean sheets · form L L D L W</p>
+  <p class="proj">31 Dec projection: 5.6% to finish top four.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Fifth-best xG difference in the league at +9.5.</li><li>xG of 33.4 is 4th in the league.</li><li>Won 2-0 at Crystal Palace in the latest game.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Scored 24 from 33.4 xG, 9.4 fewer than the chances were worth.</li><li>The last six games brought 1 win, 2 draws and 3 defeats, with 4 goals scored.</li><li>Five players flagged, including Christie suspended until 5 Jan.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Ipswich at home on 17 Jan and Fulham at home on 31 Jan.</li><li>The underlying numbers point to more points if finishing improves.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Aston Villa at home on 2 Jan and Brighton away on 5 Jan.</li><li>Leeds away on 5 Feb.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Sort out the finishing: 9.4 fewer goals than xG.</li><li>Take points from the home games against Ipswich and Fulham.</li><li>Build on the 2-0 win at Palace after a poor run.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/bournemouth.html">Bournemouth hub</a> &middot; <a href="#newcastle">&uarr; Newcastle</a> &middot; <a href="#hull-city">&darr; Hull City</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="hull-city">
+  <header class="ch"><div><p class="cn">Club 11 of 20</p><h2><a href="/clubs/hull-city.html">11. Hull City</a></h2></div><p class="cp">25 points &middot; 6-7-5</p></header>
+  <p class="verdict">Comfortably mid-table, but the underlying numbers are among the worst in the league.</p>
+  <p class="keyline">11th, 25 pts · W6 D7 L5 · goals 23-22 · xG 18.9, xGA 29.5 · 6 clean sheets · form W W L D L</p>
+  <p class="proj">31 Dec projection: 0.5% chance of relegation.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>25 points, 6 points above the bottom three.</li><li>Conceded 22 from 29.5 xGA.</li><li>Scored 23 from 18.9 xG.</li><li>McBurnie has 7 goals and 4 assists.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Lowest xG in the league at 18.9, and xG difference of -10.6.</li><li>Lost 0-5 at home to Leeds.</li><li>Six draws at home from 10 games.</li><li>Nine players flagged, including McBurnie injured.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Sunderland away and Forest away next, then Ipswich away and Palace at home.</li><li>Six points clear of the relegation zone.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Arsenal at home on 16 Jan and Brighton away on 6 Feb.</li><li>The injury list, with the top scorer McBurnie out.</li><li>Results are well ahead of xG, so a slide is a risk.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Create more chances: lowest xG in the league.</li><li>Plan without McBurnie, who has 7 goals and 4 assists.</li><li>Don't rely on results staying well ahead of the underlying numbers.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/hull-city.html">Hull City hub</a> &middot; <a href="#bournemouth">&uarr; Bournemouth</a> &middot; <a href="#spurs">&darr; Spurs</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="spurs">
+  <header class="ch"><div><p class="cn">Club 12 of 20</p><h2><a href="/clubs/tottenham-hotspur.html">12. Spurs</a></h2></div><p class="cp">24 points &middot; 6-6-6</p></header>
+  <p class="verdict">Solid at the back but blunt in attack, with a kind run after Man City.</p>
+  <p class="keyline">12th, 24 pts · W6 D6 L6 · goals 19-18 · xG 25.3, xGA 20.3 · 7 clean sheets · form D L L W D</p>
+  <p class="proj">31 Dec projection: 1.3% to finish top four.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Conceded 18, 5th fewest, with 7 clean sheets.</li><li>Positive xG difference of +4.9.</li><li>At home: 4 wins, 4 draws and 2 defeats, with 9 conceded.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Scored 19, 16th in the league, from 25.3 xG.</li><li>Only 6 goals in 8 away games.</li><li>Eleven players flagged, including Marmoush unavailable to face his parent club and listed as expected back 6 Jan.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>After Man City, the next five are Fulham away, Leeds at home, Palace away, Sunderland at home and Ipswich away.</li><li>The third-kindest next six by opponents' league position (average 13.3).</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Man City away on 3 Jan.</li><li>Leeds at home on 17 Jan.</li><li>The long injury list.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Turn chances into goals: 6.3 fewer goals than xG.</li><li>Improve away scoring: 6 goals in 8 games.</li><li>Use the kind run after City to climb the table.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/tottenham-hotspur.html">Tottenham Hotspur hub</a> &middot; <a href="#hull-city">&uarr; Hull City</a> &middot; <a href="#nottingham-forest">&darr; Nott'm Forest</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="nottingham-forest">
+  <header class="ch"><div><p class="cn">Club 13 of 20</p><h2><a href="/clubs/nottingham-forest.html">13. Nott'm Forest</a></h2></div><p class="cp">19 points &middot; 4-7-7</p></header>
+  <p class="verdict">Creating far more than they score, and the biggest under-performers against xG.</p>
+  <p class="keyline">13th, 19 pts · W4 D7 L7 · goals 19-25 · xG 29.9, xGA 24.0 · 2 clean sheets · form D D W L D</p>
+  <p class="proj">31 Dec projection: 1.5% chance of relegation.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>xG difference of +5.9, 7th best in the league.</li><li>xG of 29.9 is 8th in the league.</li><li>Delap has 6 goals.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Scored 19 from 29.9 xG, 10.9 fewer than the chances were worth, the worst finishing gap in the league.</li><li>Seven draws and only 2 clean sheets.</li><li>One win and no clean sheets in 10 away games.</li><li>Five players flagged, including Ndoye doubtful (25%).</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Fulham at home on 2 Jan and Hull at home on 5 Jan, both winnable games on paper.</li><li>3 points above Coventry in 17th.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Man City away on 16 Jan, Chelsea away on 30 Jan and Brentford at home on 6 Feb.</li><li>If the finishing doesn't improve, the gap to the bottom could shrink.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Fix the finishing: 10.9 fewer goals than xG.</li><li>Turn draws into wins: seven draws.</li><li>Improve away from home: one win in 10.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/nottingham-forest.html">Nottingham Forest hub</a> &middot; <a href="#spurs">&uarr; Spurs</a> &middot; <a href="#everton">&darr; Everton</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="everton">
+  <header class="ch"><div><p class="cn">Club 14 of 20</p><h2><a href="/clubs/everton.html">14. Everton</a></h2></div><p class="cp">19 points &middot; 4-7-7</p></header>
+  <p class="verdict">Sliding, especially away from home, and short of goals.</p>
+  <p class="keyline">14th, 19 pts · W4 D7 L7 · goals 18-25 · xG 23.5, xGA 28.0 · 5 clean sheets · form D L L L D</p>
+  <p class="proj">31 Dec projection: 7.0% chance of relegation.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Decent at home: 3 wins, 4 draws and 2 defeats from 9.</li><li>Barry has 7 goals.</li><li>Only one player flagged, Nørgaard.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Won 1 of the last nine: 1 win, 3 draws and 5 defeats.</li><li>Away: 1 win, 3 draws and 5 defeats, with 15 conceded.</li><li>Scored 18 from 23.5 xG, and Barry has 7 from 10.00 xG.</li><li>The latest result was a 0-0 home draw with Man City.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Coventry away on 16 Jan.</li><li>Three points above Coventry in 17th.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Leeds away on 1 Jan was 3-0 to Leeds with 16 minutes left when checked, but is not included here.</li><li>Aston Villa at home, Brentford at home, Liverpool away and Newcastle at home follow.</li><li>The second-hardest next six by opponents' league position (average 8.2).</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Improve away form: 6 points from 9 games.</li><li>Get more from Barry and the attack: 5.5 fewer goals than xG.</li><li>Take points before the harder run sets in.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/everton.html">Everton hub</a> &middot; <a href="#nottingham-forest">&uarr; Nott'm Forest</a> &middot; <a href="#man-utd">&darr; Man Utd</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="man-utd">
+  <header class="ch"><div><p class="cn">Club 15 of 20</p><h2><a href="/clubs/manchester-united.html">15. Man Utd</a></h2></div><p class="cp">17 points &middot; 4-5-9</p></header>
+  <p class="verdict">No away win all season and the hardest run coming, despite creating plenty.</p>
+  <p class="keyline">15th, 17 pts · W4 D5 L9 · goals 25-35 · xG 32.5, xGA 32.4 · 2 clean sheets · form W L L W W</p>
+  <p class="proj">31 Dec projection: 11.2% chance of relegation.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Won the last two, 2-0 against Forest and 2-0 against Sunderland.</li><li>xG of 32.5 is 6th in the league.</li><li>At home: 4 wins, 2 draws and 3 defeats.</li><li>B.Fernandes has 8 goals and 5 assists.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>No away win: 0 wins, 3 draws and 6 defeats from 9, with 19 conceded.</li><li>35 goals conceded and only 2 clean sheets.</li><li>Scored 25 from 32.5 xG, 7.5 fewer than the chances were worth.</li><li>Nine players flagged, including Šeško, Mount, Baleba and Ugarte injured.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>9 points from the last six games: 3 wins and 3 defeats.</li><li>Home games against Newcastle, Liverpool and Chelsea in the next six.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>The hardest next six games in the league by opponents' league position (average 6.2): Brighton, Newcastle, Villa, Liverpool, Brentford and Chelsea.</li><li>Brighton away on 2 Jan.</li><li>Only 1 point above Coventry in 17th.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Find a first away win: none in 9 games.</li><li>Tighten the defence: 35 conceded.</li><li>Convert more chances: 7.5 fewer goals than xG.</li><li>Manage the injury list through the hardest run in the league.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/manchester-united.html">Manchester United hub</a> &middot; <a href="#everton">&uarr; Everton</a> &middot; <a href="#sunderland">&darr; Sunderland</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="sunderland">
+  <header class="ch"><div><p class="cn">Club 16 of 20</p><h2><a href="/clubs/sunderland.html">16. Sunderland</a></h2></div><p class="cp">17 points &middot; 4-5-9</p></header>
+  <p class="verdict">The lowest scorers in the league, though form has picked up recently.</p>
+  <p class="keyline">16th, 17 pts · W4 D5 L9 · goals 16-27 · xG 23.2, xGA 28.8 · 6 clean sheets · form W D D W L</p>
+  <p class="proj">31 Dec projection: 15.7% chance of relegation.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Won 3, drew 3 and lost 3 of the last nine, after 1 win in the first nine.</li><li>Six clean sheets.</li><li>Level on points with Man Utd, one above Coventry.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Fewest goals in the league: 16 from 23.2 xG.</li><li>No player has more than 3 goals.</li><li>Away: 2 wins, 2 draws and 6 defeats, with 17 conceded.</li><li>Ten players flagged, including Xhaka and Brobbey injured.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Hull at home on 2 Jan and Coventry at home on 24 Jan.</li><li>Mundle is listed as expected back on 2 Jan and Talbi on 16 Jan.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Liverpool at home on 5 Jan, Chelsea away on 16 Jan and Villa at home on 6 Feb.</li><li>Only 1 point above Coventry.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Find goals: 16 scored, the fewest in the league, and 7.2 below xG.</li><li>Make home games count: 9 points from 8.</li><li>Use the Hull and Coventry home games to open a gap.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/sunderland.html">Sunderland hub</a> &middot; <a href="#man-utd">&uarr; Man Utd</a> &middot; <a href="#coventry-city">&darr; Coventry City</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="coventry-city">
+  <header class="ch"><div><p class="cn">Club 17 of 20</p><h2><a href="/clubs/coventry-city.html">17. Coventry City</a></h2></div><p class="cp">16 points &middot; 5-1-12</p></header>
+  <p class="verdict">Leaking goals and short of draws, and in the relegation fight.</p>
+  <p class="keyline">17th, 16 pts · W5 D1 L12 · goals 19-40 · xG 20.0, xGA 32.9 · 2 clean sheets · form L L D L L</p>
+  <p class="proj">31 Dec projection: 61.5% chance of relegation.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Five wins, more than Fulham, Palace or Ipswich.</li><li>Better at home: 4 wins from 10.</li><li>Rudoni has 5 goals.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>40 goals conceded, and 7.1 more than the 32.9 xGA.</li><li>Only one draw all season.</li><li>Away: 1 win, 1 draw and 6 defeats, scoring 5 in 8.</li><li>Lost 24 goals in the last nine games.</li><li>Six players flagged, including Awoniyi injured and Onyeka suspended until 6 Jan.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Ipswich away on 6 Jan is a direct relegation six-pointer.</li><li>Everton at home on 16 Jan and Palace away on 6 Feb.</li><li>The fourth-kindest next six by opponents' league position (average 13.0).</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Liverpool away on 2 Jan.</li><li>Leeds at home on 31 Jan.</li><li>3 points from Fulham, Palace and Ipswich, who are all on 13.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Stop the goals: 40 conceded, 7.1 more than xGA.</li><li>Target the games against fellow strugglers: Ipswich, Everton and Palace.</li><li>Improve away from home: 4 points from 8 games.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/coventry-city.html">Coventry City hub</a> &middot; <a href="#sunderland">&uarr; Sunderland</a> &middot; <a href="#fulham">&darr; Fulham</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="fulham">
+  <header class="ch"><div><p class="cn">Club 18 of 20</p><h2><a href="/clubs/fulham.html">18. Fulham</a></h2></div><p class="cp">13 points &middot; 2-7-9</p></header>
+  <p class="verdict">Winless in nine and struggling at home, in the bottom three.</p>
+  <p class="keyline">18th, 13 pts · W2 D7 L9 · goals 16-29 · xG 23.2, xGA 33.0 · 3 clean sheets · form D L L L L</p>
+  <p class="proj">31 Dec projection: 53.2% chance of relegation.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Better away than at home: 8 points from 9 away games, against 5 from 9 at home.</li><li>Seven draws show they are often close.</li><li>Conceded 29 from 33.0 xGA.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Only two wins all season, and winless in the last nine (4 draws, 5 defeats).</li><li>Worst home record in the league: 5 points from 9.</li><li>Scored 16 from 23.2 xG.</li><li>Lost 18 goals in the last nine, with no clean sheet.</li><li>King and Bobb are injured, both listed as expected back 16 Jan.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Forest away on 2 Jan.</li><li>King and Bobb listed as expected back on 16 Jan.</li><li>Level on 13 points with Palace and Ipswich.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Spurs at home, Newcastle away, Villa at home, Bournemouth away and Man City at home follow.</li><li>53.2% relegation chance in the 31 Dec projection.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Fix the home form: 5 points from 9 games.</li><li>Find goals: 7.2 fewer than xG.</li><li>Turn some of the seven draws into wins.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/fulham.html">Fulham hub</a> &middot; <a href="#coventry-city">&uarr; Coventry City</a> &middot; <a href="#crystal-palace">&darr; Crystal Palace</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="crystal-palace">
+  <header class="ch"><div><p class="cn">Club 19 of 20</p><h2><a href="/clubs/crystal-palace.html">19. Crystal Palace</a></h2></div><p class="cp">13 points &middot; 3-4-11</p></header>
+  <p class="verdict">The leakiest defence in the league, with key players missing.</p>
+  <p class="keyline">19th, 13 pts · W3 D4 L11 · goals 23-41 · xG 22.7, xGA 37.8 · 1 clean sheet · form D W D D L</p>
+  <p class="proj">31 Dec projection: 69.7% chance of relegation.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Scored 23, more than Fulham, Coventry or Ipswich.</li><li>Unbeaten in four of the last six before losing 0-2 to Bournemouth: form D W D D L.</li><li>Mateta has 5 goals.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Most goals conceded in the league: 41, from 37.8 xGA.</li><li>Only one clean sheet, and none at home.</li><li>Home record: 2 wins, 1 draw and 6 defeats.</li><li>Nine players flagged, including Mateta injured and Kamada suspended until 6 Jan.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Spurs at home on 24 Jan, Hull away on 31 Jan and Coventry at home on 6 Feb.</li><li>Level on points with Fulham and Ipswich.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Brentford away, Chelsea at home and Liverpool away in the next three.</li><li>Mateta injured.</li><li>69.7% relegation chance in the 31 Dec projection.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Fix the defence first: 41 conceded and one clean sheet.</li><li>Get Mateta fit: he is the top scorer with 5.</li><li>Target the home games against Spurs and Coventry.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/crystal-palace.html">Crystal Palace hub</a> &middot; <a href="#fulham">&uarr; Fulham</a> &middot; <a href="#ipswich-town">&darr; Ipswich Town</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+<section class="club" id="ipswich-town">
+  <header class="ch"><div><p class="cn">Club 20 of 20</p><h2><a href="/clubs/ipswich-town.html">20. Ipswich Town</a></h2></div><p class="cp">13 points &middot; 3-4-11</p></header>
+  <p class="verdict">Bottom, winless in nine, and the worst underlying numbers in the league.</p>
+  <p class="keyline">20th, 13 pts · W3 D4 L11 · goals 18-39 · xG 19.9, xGA 35.5 · 1 clean sheet · form L L L D L</p>
+  <p class="proj">31 Dec projection: 79.3% chance of relegation.</p>
+  <div class="swot"><div class="sw s-s"><h3>Strengths</h3><ul><li>Level on 13 points with Fulham and Palace, so not cut adrift.</li><li>Three players flagged, fewer than most rivals.</li></ul></div><div class="sw s-w"><h3>Weaknesses</h3><ul><li>Worst xG difference in the league at -15.6.</li><li>Winless in the last nine: 2 draws and 7 defeats, scoring 4 and conceding 21.</li><li>One goal in the last six games.</li><li>Away: 1 win, 1 draw and 7 defeats, with 23 conceded.</li><li>One clean sheet all season.</li></ul></div></div>
+  <div class="swot" style="margin-top:12px"><div class="sw s-o"><h3>Opportunities</h3><ul><li>Coventry at home on 6 Jan is a direct relegation six-pointer.</li><li>Hull at home on 23 Jan and Spurs at home on 6 Feb.</li></ul></div><div class="sw s-t"><h3>Threats</h3><ul><li>Arsenal away on 2 Jan.</li><li>Bournemouth away and Villa away.</li><li>79.3% relegation chance in the 31 Dec projection, the highest in the league.</li></ul></div></div>
+  <div class="recs"><h3>Recommendations</h3><ol><li>Stop conceding: 39 goals, and 21 in the last nine.</li><li>Find goals: one in the last six games.</li><li>Make the home game against Coventry count.</li></ol></div>
+  <p class="clublinks"><a href="/clubs/ipswich-town.html">Ipswich Town hub</a> &middot; <a href="#crystal-palace">&uarr; Crystal Palace</a> &middot; <a href="#jump">Back to club list</a></p>
+</section>
+
+  <h2>Notes</h2>
+  <p class="note">Data as of Thursday 31 December 2026, 17:08 UK, after gameweek 18. Leeds v Everton on Friday 1 January was still being played when this analysis was written (Leeds led 3-0 after 76 minutes), so it is not included. Projections come from a 20,000-season simulation run on 31 December. Home and away splits and recent runs are worked out from each club's results. Nothing here is a guarantee of future results.</p>
+
+  <footer>by @tamerton &middot; <a href="https://football.tamertongroup.co.uk">Football Terminal</a> &middot; <a href="/articles/">More articles</a></footer>
+<p class="ft-related">Related on Football Terminal: <a href="/premier-league/">Premier League table</a><a href="/clubs/">Club hubs</a><a href="/premier-league/stats.html">Player stats</a><a href="/premier-league/fixture-difficulty.html">Fixture difficulty</a><a href="/premier-league/injuries.html">Injuries</a><a href="/articles/premier-league-end-of-year-school-reports-2026.html">End-of-year school reports</a></p>
+</article>
+<script src="/assets/shop/shop.js"></script>
+</body>
+</html>
